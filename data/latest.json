@@ -1,5 +1,17 @@
 [
   {
+    "id": "linkedin-4461163914",
+    "company": "DoorDash",
+    "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4461163914",
+    "sponsorship": "",
+    "posted": "2026-11-29",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-ea60737f-7820-48d9-ad85-73bfa192de43",
     "company": "GlobalFoundries",
     "title": "Design-for-Test Engineer New Grad",
@@ -24,49 +36,13 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4470483355",
-    "company": "Authentic",
-    "title": "New Grad Software Engineer",
+    "id": "linkedin-4471637029",
+    "company": "REI Systems",
+    "title": "Associate Software Engineer- Java full stack",
     "locations": [
-      "New York, NY"
+      "Sterling, VA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4470483355",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4480515600",
-    "company": "Intuit",
-    "title": "Software Engineer 1",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4480515600",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4480521360",
-    "company": "Intuit",
-    "title": "Software Engineer 1",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4480521360",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4488182554",
-    "company": "Chewy",
-    "title": "Software Engineer I",
-    "locations": [
-      "Boston, MA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4488182554",
+    "url": "https://www.linkedin.com/jobs/view/4471637029",
     "sponsorship": "",
     "posted": "2026-11-28",
     "source": "LinkedIn"
@@ -84,109 +60,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4488455562",
-    "company": "Maverick Power",
-    "title": "Junior Software Developer - Research and Development",
+    "id": "linkedin-4480515600",
+    "company": "Intuit",
+    "title": "Software Engineer 1",
     "locations": [
-      "Plano, TX"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4488455562",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4471637029",
-    "company": "REI Systems",
-    "title": "Associate Software Engineer- Java full stack",
-    "locations": [
-      "Sterling, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4471637029",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4488461743",
-    "company": "ICE",
-    "title": "Associate Full Stack Developer",
-    "locations": [
-      "Jacksonville, FL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4488461743",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4460773310",
-    "company": "IBM",
-    "title": "Entry Level Back End Developer 2026",
-    "locations": [
-      "Poughkeepsie, AR"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4460773310",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4495375332",
-    "company": "Fonzi AI",
-    "title": "Founding Forward Deployed Engineer",
-    "locations": [
-      "New York City Metropolitan Area"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4495375332",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4495372600",
-    "company": "Fonzi AI",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "New York City Metropolitan Area"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4495372600",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4494241538",
-    "company": "FDE Times",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4494241538",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4487346365",
-    "company": "DigiCert",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "Denver, CO"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4487346365",
-    "sponsorship": "",
-    "posted": "2026-11-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4462716979",
-    "company": "Handshake",
-    "title": "Forward Deployed Engineer, Enterprise AI",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4462716979",
+    "url": "https://www.linkedin.com/jobs/view/4480515600",
     "sponsorship": "",
     "posted": "2026-11-28",
     "source": "LinkedIn"
@@ -228,30 +108,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4478483527",
-    "company": "Delta Air Lines",
-    "title": "Associate Software Development Engineer",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4478483527",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4479307098",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Search)",
-    "locations": [
-      "Las Vegas, NV"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4479307098",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4495085178",
     "company": "Archer",
     "title": "Software Engineer I-Java/Springboot/SQL (Commercial & Investment Bank - Post-Trade Technology)",
@@ -259,78 +115,6 @@
       "Newark, DE"
     ],
     "url": "https://www.linkedin.com/jobs/view/4495085178",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4495074358",
-    "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4495074358",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4488024465",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Amazon Leo, Early Career - 2027 (US)",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4488024465",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4461512347",
-    "company": "Honeywell Aerospace",
-    "title": "Software Engineering Full Time Employee - Recent Grad 2027",
-    "locations": [
-      "United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4461512347",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4488095020",
-    "company": "Amazon",
-    "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4488095020",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4479197629",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Search)",
-    "locations": [
-      "Miami, FL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4479197629",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4488061123",
-    "company": "StubHub",
-    "title": "Software Engineer I (New Grad) - Consumer Experience",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4488061123",
     "sponsorship": "",
     "posted": "2026-11-27",
     "source": "LinkedIn"
@@ -348,13 +132,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4479190948",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Search)",
+    "id": "linkedin-4478483527",
+    "company": "Delta Air Lines",
+    "title": "Associate Software Development Engineer",
     "locations": [
-      "Boise, ID"
+      "Atlanta, GA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4479190948",
+    "url": "https://www.linkedin.com/jobs/view/4478483527",
     "sponsorship": "",
     "posted": "2026-11-27",
     "source": "LinkedIn"
@@ -367,54 +151,6 @@
       "Phoenix, AZ"
     ],
     "url": "https://www.linkedin.com/jobs/view/4495587868",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4420697363",
-    "company": "Deloitte",
-    "title": "Palantir Forward Deployed Engineer - GPS",
-    "locations": [
-      "Austin, TX"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4420697363",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4495329934",
-    "company": "Speak to Kit",
-    "title": "Forward Deployed Engineer, Enterprise AI",
-    "locations": [
-      "New York, United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4495329934",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4486239835",
-    "company": "Scout Global",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "New York, United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4486239835",
-    "sponsorship": "",
-    "posted": "2026-11-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4493409196",
-    "company": "Scout Global",
-    "title": "Founding Forward Deployed Engineer",
-    "locations": [
-      "New York, United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4493409196",
     "sponsorship": "",
     "posted": "2026-11-27",
     "source": "LinkedIn"
@@ -454,150 +190,6 @@
     "sponsorship": "Other",
     "posted": "2026-11-26",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "linkedin-4476691309",
-    "company": "BAE Systems, Inc.",
-    "title": "Entry Level Software Engineer",
-    "locations": [
-      "Wayne, NJ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4476691309",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4486555733",
-    "company": "Twitch",
-    "title": "Software Dev Engineer I - Security Platform",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4486555733",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4486771432",
-    "company": "Priceline",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4486771432",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4460204620",
-    "company": "Whatnot",
-    "title": "Software Engineer, 2027 New Grad",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4460204620",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4449548361",
-    "company": "TikTok USDS Joint Venture",
-    "title": "Software Engineer Graduate (Search) - 2027 Start",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4449548361",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4495296965",
-    "company": "Gini Talent",
-    "title": "Junior Software Engineer",
-    "locations": [
-      "Texas, United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4495296965",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4460205602",
-    "company": "Whatnot",
-    "title": "Software Engineer, 2027 New Grad",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4460205602",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4487596998",
-    "company": "Crew",
-    "title": "Junior Software Engineer",
-    "locations": [
-      "Des Moines, IA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4487596998",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4486560693",
-    "company": "Twitch",
-    "title": "Software Dev Engineer I - Security Platform",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4486560693",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4469676076",
-    "company": "Conversion",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4469676076",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4420694418",
-    "company": "Deloitte",
-    "title": "Palantir Forward Deployed Engineer - GPS",
-    "locations": [
-      "Nashville, TN"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4420694418",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4493815368",
-    "company": "Apollo Solutions",
-    "title": "Forward Deployed Engineer",
-    "locations": [
-      "New York City Metropolitan Area"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4493815368",
-    "sponsorship": "",
-    "posted": "2026-11-26",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-2565567e-75a7-4ed1-9ff8-0a0d63006997",
