@@ -12,6 +12,54 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4461177167",
+    "company": "DoorDash",
+    "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4461177167",
+    "sponsorship": "",
+    "posted": "2026-11-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4454805111",
+    "company": "Notion",
+    "title": "Software Engineer, New Grad (Dec 2026)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4454805111",
+    "sponsorship": "",
+    "posted": "2026-11-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4494289712",
+    "company": "TalentHop",
+    "title": "Software Engineer I",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4494289712",
+    "sponsorship": "",
+    "posted": "2026-11-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4483087668",
+    "company": "Gainwell Technologies",
+    "title": "Early Career C# .Net Developer",
+    "locations": [
+      "Florida, United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4483087668",
+    "sponsorship": "",
+    "posted": "2026-11-29",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-ea60737f-7820-48d9-ad85-73bfa192de43",
     "company": "GlobalFoundries",
     "title": "Design-for-Test Engineer New Grad",
@@ -60,13 +108,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4480515600",
-    "company": "Intuit",
-    "title": "Software Engineer 1",
+    "id": "linkedin-4488461743",
+    "company": "ICE",
+    "title": "Associate Full Stack Developer",
     "locations": [
-      "New York, NY"
+      "Jacksonville, FL"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4480515600",
+    "url": "https://www.linkedin.com/jobs/view/4488461743",
     "sponsorship": "",
     "posted": "2026-11-28",
     "source": "LinkedIn"
@@ -132,6 +180,18 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4479190948",
+    "company": "Affirm",
+    "title": "Software Engineer I, Fullstack (Search)",
+    "locations": [
+      "Boise, ID"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4479190948",
+    "sponsorship": "",
+    "posted": "2026-11-27",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4478483527",
     "company": "Delta Air Lines",
     "title": "Associate Software Development Engineer",
@@ -151,6 +211,30 @@
       "Phoenix, AZ"
     ],
     "url": "https://www.linkedin.com/jobs/view/4495587868",
+    "sponsorship": "",
+    "posted": "2026-11-27",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4495074358",
+    "company": "TikTok",
+    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4495074358",
+    "sponsorship": "",
+    "posted": "2026-11-27",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4486783369",
+    "company": "Magnite",
+    "title": "Engineer I",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4486783369",
     "sponsorship": "",
     "posted": "2026-11-27",
     "source": "LinkedIn"
@@ -1546,6 +1630,18 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-11-16",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-4263030007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1565,18 +1661,6 @@
       "Honolulu, Hawaii, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
-    "sponsorship": "",
-    "posted": "2026-11-16",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5283460007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Colorado Springs, Colorado, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
     "sponsorship": "",
     "posted": "2026-11-16",
     "source": "Greenhouse"
@@ -6117,18 +6201,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-701a9307-0619-45d3-b077-cabe9897cd12",
-    "company": "Palantir",
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
-    "sponsorship": "",
-    "posted": "2026-08-31",
-    "source": "Lever"
-  },
-  {
     "id": "simplify-3e1957cd-768a-47fc-9140-cae0d35bb273",
     "company": "Cogent Security",
     "title": "Forward Deployed Agent Engineer - Early Career",
@@ -8772,18 +8844,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-56706b17-a1d7-48dd-bba3-9ffdfd036a04",
-    "company": "Realm",
-    "title": "Software Engineer New Grad",
-    "locations": [
-      "Remote in USA"
-    ],
-    "url": "https://jobs.ashbyhq.com/realmalliance/56d8b433-31ad-43a2-997e-b8538f5f2c9f/application?embed=true",
-    "sponsorship": "Other",
-    "posted": "2026-04-03",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "lever-palantir-e6789b17-62fb-4226-a079-f8c17ff19e2d",
     "company": "Palantir",
     "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
@@ -8866,30 +8926,6 @@
     "sponsorship": "",
     "posted": "2025-12-10",
     "source": "Ashby"
-  },
-  {
-    "id": "lever-palantir-33243fb5-6907-40c7-930c-968b25d825d0",
-    "company": "Palantir",
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
-    "sponsorship": "",
-    "posted": "2025-10-29",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-91117724-9389-48dc-912f-98e48d4d45d8",
-    "company": "Palantir",
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
-    "sponsorship": "",
-    "posted": "2025-10-29",
-    "source": "Lever"
   },
   {
     "id": "ashby-openai-db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f",
