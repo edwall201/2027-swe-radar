@@ -12,6 +12,30 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "linkedin-4490793960",
+    "company": "Shield",
+    "title": "Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490793960",
+    "sponsorship": "",
+    "posted": "2026-12-05",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497727873",
+    "company": "Booz Allen Hamilton",
+    "title": "Agentic Forward Deployed Engineer",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497727873",
+    "sponsorship": "",
+    "posted": "2026-12-05",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-0f2e35aa-7623-4bce-a1f9-7cfb67397735",
     "company": "AbbVie",
     "title": "Associate Data Engineer 1",
@@ -55,19 +79,6 @@
       "Plano, TX"
     ],
     "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127",
-    "sponsorship": "Other",
-    "posted": "2026-12-04",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-7154abf7-9403-4b4f-b702-044e3be867da",
-    "company": "H-E-B",
-    "title": "Software Engineer 1",
-    "locations": [
-      "Austin, TX",
-      "San Antonio, TX"
-    ],
-    "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
     "sponsorship": "Other",
     "posted": "2026-12-04",
     "source": "SimplifyJobs"
@@ -265,18 +276,6 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497536466",
-    "company": "Emonics LLC",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4497536466",
-    "sponsorship": "",
-    "posted": "2026-12-04",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4463950891",
     "company": "Nominal",
     "title": "Software Engineer - New Grad (Summer 2027)",
@@ -289,13 +288,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497533428",
-    "company": "Emonics LLC",
-    "title": "Backend Python Developer - Entry Level",
+    "id": "linkedin-4463943949",
+    "company": "Nominal",
+    "title": "Software Engineer - New Grad (Summer 2027)",
     "locations": [
-      "Boston, MA"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4497533428",
+    "url": "https://www.linkedin.com/jobs/view/4463943949",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497536466",
+    "company": "Emonics LLC",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497536466",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
@@ -308,18 +319,6 @@
       "San Jose, CA"
     ],
     "url": "https://www.linkedin.com/jobs/view/4497386595",
-    "sponsorship": "",
-    "posted": "2026-12-04",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4484392156",
-    "company": "Applied Materials",
-    "title": "2027 Software Engineer New College Grad (Bachelor's) - Gloucester, MA",
-    "locations": [
-      "Gloucester, MA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4484392156",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
@@ -349,6 +348,30 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4484392156",
+    "company": "Applied Materials",
+    "title": "2027 Software Engineer New College Grad (Bachelor's) - Gloucester, MA",
+    "locations": [
+      "Gloucester, MA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4484392156",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4473553018",
+    "company": "Collins Aerospace",
+    "title": "Software Engineer I, Onsite",
+    "locations": [
+      "Cedar Rapids, IA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4473553018",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4496112805",
     "company": "Lockheed Martin",
     "title": "Software Engineer - Early Career",
@@ -373,6 +396,30 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4498815962",
+    "company": "Nike",
+    "title": "Software Engineer I",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4498815962",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4489530140",
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend (Continuous Delivery)",
+    "locations": [
+      "Houston, TX"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4489530140",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4472634974",
     "company": "Oracle",
     "title": "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
@@ -380,6 +427,138 @@
       "Nashville, TN"
     ],
     "url": "https://www.linkedin.com/jobs/view/4472634974",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4489521711",
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend (Continuous Delivery)",
+    "locations": [
+      "Miami, FL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4489521711",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4434155093",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, New Grad - Defense",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4434155093",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4474415937",
+    "company": "Nominal",
+    "title": "Forward Deployed Engineer, AI",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4474415937",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4474433200",
+    "company": "Nominal",
+    "title": "Forward Deployed Engineer, AI",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4474433200",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4498274975",
+    "company": "Peri",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4498274975",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490552340",
+    "company": "Amazon Web Services (AWS)",
+    "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490552340",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490549478",
+    "company": "Amazon Web Services (AWS)",
+    "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490549478",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490068352",
+    "company": "4Minds",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490068352",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497536290",
+    "company": "Fonzi AI",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York City Metropolitan Area"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497536290",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4438137068",
+    "company": "Doppel",
+    "title": "Forward Deployed Engineer (SF)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4438137068",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4373280392",
+    "company": "Baseten",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4373280392",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
@@ -733,18 +912,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5283460007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Colorado Springs, Colorado, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-03",
-    "source": "Greenhouse"
-  },
-  {
     "id": "gh-andurilindustries-5304081007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -752,6 +919,18 @@
       "Washington, District of Columbia, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "Greenhouse"
@@ -925,13 +1104,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4495441872",
-    "company": "Oak Recruiting",
-    "title": "Associate Software Engineer",
+    "id": "linkedin-4454805111",
+    "company": "Notion",
+    "title": "Software Engineer, New Grad (Dec 2026)",
     "locations": [
-      "Austin, TX"
+      "San Francisco, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4495441872",
+    "url": "https://www.linkedin.com/jobs/view/4454805111",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "LinkedIn"
@@ -961,13 +1140,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4454805111",
-    "company": "Notion",
-    "title": "Software Engineer, New Grad (Dec 2026)",
+    "id": "linkedin-4495722341",
+    "company": "Rise Technical",
+    "title": "Forward Deployed Engineer (Enterprise AI / TypeScript)",
     "locations": [
-      "San Francisco, CA"
+      "Manhattan, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4454805111",
+    "url": "https://www.linkedin.com/jobs/view/4495722341",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4418053297",
+    "company": "Deloitte",
+    "title": "Anthropic Forward Deployed Engineer - GPS",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4418053297",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4418043933",
+    "company": "Deloitte",
+    "title": "Anthropic Forward Deployed Engineer - GPS",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4418043933",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "LinkedIn"
@@ -1040,18 +1243,6 @@
       "Needham, MA"
     ],
     "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003",
-    "sponsorship": "Other",
-    "posted": "2026-12-02",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-e98a6268-e32c-49e7-8c33-cf24465a9798",
-    "company": "Northrop Grumman",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "Palmdale, CA"
-    ],
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843",
     "sponsorship": "Other",
     "posted": "2026-12-02",
     "source": "SimplifyJobs"
@@ -1189,49 +1380,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "linkedin-4497273549",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Disputes Platform)",
+    "id": "linkedin-4497875018",
+    "company": "Naval Nuclear Laboratory (FMP)",
+    "title": "Entry Level Computer Engineer/Software Developer",
     "locations": [
-      "Las Vegas, NV"
+      "Niskayuna, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4497273549",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4497272597",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Disputes Platform)",
-    "locations": [
-      "Miami, FL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4497272597",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4482066164",
-    "company": "Garmin",
-    "title": "Software Engineer 1 (C++ MEC MapTech)",
-    "locations": [
-      "Olathe, KS"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4482066164",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4497831759",
-    "company": "Honeywell Aerospace",
-    "title": "Software Engineer I",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4497831759",
+    "url": "https://www.linkedin.com/jobs/view/4497875018",
     "sponsorship": "",
     "posted": "2026-12-02",
     "source": "LinkedIn"
@@ -1249,37 +1404,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497268843",
-    "company": "Affirm",
-    "title": "Software Engineer I, Fullstack (Disputes Platform)",
-    "locations": [
-      "Salt Lake City, UT"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4497268843",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4481570391",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "id": "linkedin-4495427572",
+    "company": "Litera",
+    "title": "Associate Software Engineer",
     "locations": [
       "Denver, CO"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4481570391",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4481572374",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
-    "locations": [
-      "Detroit, MI"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4481572374",
+    "url": "https://www.linkedin.com/jobs/view/4495427572",
     "sponsorship": "",
     "posted": "2026-12-02",
     "source": "LinkedIn"
@@ -1297,6 +1428,42 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4481572374",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4481572374",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4481570391",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4481570391",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4495417227",
+    "company": "IBM",
+    "title": "Entry Level Software Engineer 2027",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4495417227",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4481216399",
     "company": "EBSCO Information Services",
     "title": "Software Dev Engineer I",
@@ -1304,6 +1471,54 @@
       "Birmingham, AL"
     ],
     "url": "https://www.linkedin.com/jobs/view/4481216399",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4494170736",
+    "company": "Trail",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4494170736",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4495407948",
+    "company": "webAI",
+    "title": "Forward Deployed Software Engineer",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4495407948",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497804874",
+    "company": "Hippocratic AI",
+    "title": "Forward Deployed Engineer (Charolotte, NC)",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497804874",
+    "sponsorship": "",
+    "posted": "2026-12-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4467448241",
+    "company": "Venn",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4467448241",
     "sponsorship": "",
     "posted": "2026-12-02",
     "source": "LinkedIn"
@@ -1340,18 +1555,6 @@
       "Columbia, MD"
     ],
     "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
-    "sponsorship": "Other",
-    "posted": "2026-12-01",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-46da53f0-e7f5-42d0-b227-e9d64ddd36cb",
-    "company": "Northrop Grumman",
-    "title": "Associate Embedded Software Engineer",
-    "locations": [
-      "Beavercreek, OH"
-    ],
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623",
     "sponsorship": "Other",
     "posted": "2026-12-01",
     "source": "SimplifyJobs"
@@ -1888,18 +2091,6 @@
       "Norcross, GA"
     ],
     "url": "https://usan.bamboohr.com/careers/204/",
-    "sponsorship": "Other",
-    "posted": "2026-11-20",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-0e961056-83ab-48ac-b418-5d457f9c4031",
-    "company": "L3Harris Technologies",
-    "title": "Associate Embedded Software Engineer",
-    "locations": [
-      "Fort Wayne, IN"
-    ],
-    "url": "https://jobs.l3harris.com/job/Fort-Wayne-Associate,-Embedded-Software-Engineer-IN-46818/1452529800/?ats=successfactors",
     "sponsorship": "Other",
     "posted": "2026-11-20",
     "source": "SimplifyJobs"
@@ -5117,18 +5308,6 @@
     "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true",
     "sponsorship": "Other",
     "posted": "2026-09-26",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-8593e14d-835b-423d-8b1c-eb67b2318a92",
-    "company": "RTX",
-    "title": "Software Engineer 1",
-    "locations": [
-      "West Valley City, UT"
-    ],
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568",
-    "sponsorship": "Other",
-    "posted": "2026-09-25",
     "source": "SimplifyJobs"
   },
   {
