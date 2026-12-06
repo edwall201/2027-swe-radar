@@ -12,13 +12,13 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4496180299",
-    "company": "F1 Talent Connect",
-    "title": "Junior Software Engineer \u2013 December 2026 Graduates",
+    "id": "linkedin-4483117886",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
     "locations": [
-      "Boston, IN"
+      "Redmond, WA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4496180299",
+    "url": "https://www.linkedin.com/jobs/view/4483117886",
     "sponsorship": "",
     "posted": "2026-12-05",
     "source": "LinkedIn"
@@ -31,30 +31,6 @@
       "Denver, CO"
     ],
     "url": "https://www.linkedin.com/jobs/view/4434136634",
-    "sponsorship": "",
-    "posted": "2026-12-05",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4474745093",
-    "company": "Amazon",
-    "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
-    "locations": [
-      "Austin, TX"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4474745093",
-    "sponsorship": "",
-    "posted": "2026-12-05",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4483117886",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4483117886",
     "sponsorship": "",
     "posted": "2026-12-05",
     "source": "LinkedIn"
@@ -288,6 +264,18 @@
     "source": "Greenhouse"
   },
   {
+    "id": "linkedin-4497377928",
+    "company": "TikTok",
+    "title": "Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497377928",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4463950891",
     "company": "Nominal",
     "title": "Software Engineer - New Grad (Summer 2027)",
@@ -312,25 +300,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497377928",
-    "company": "TikTok",
-    "title": "Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start",
+    "id": "linkedin-4497536466",
+    "company": "Emonics LLC",
+    "title": "Associate Software Engineer",
     "locations": [
-      "Seattle, WA"
+      "Phoenix, AZ"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4497377928",
+    "url": "https://www.linkedin.com/jobs/view/4497536466",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497590177",
+    "id": "linkedin-4497386595",
     "company": "TikTok",
-    "title": "Software Engineer Graduate (Global E-commerce-Search) - 2027 Start",
+    "title": "Software Engineer Graduate (Foundation Platform) - 2027 Start",
     "locations": [
-      "Seattle, WA"
+      "San Jose, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4497590177",
+    "url": "https://www.linkedin.com/jobs/view/4497386595",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497533428",
+    "company": "Emonics LLC",
+    "title": "Backend Python Developer - Entry Level",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497533428",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
@@ -348,13 +348,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4497386595",
-    "company": "TikTok",
-    "title": "Software Engineer Graduate (Foundation Platform) - 2027 Start",
+    "id": "linkedin-4497569839",
+    "company": "Comcast",
+    "title": "Software Engineer 1",
     "locations": [
-      "San Jose, CA"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4497386595",
+    "url": "https://www.linkedin.com/jobs/view/4497569839",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497590177",
+    "company": "TikTok",
+    "title": "Software Engineer Graduate (Global E-commerce-Search) - 2027 Start",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497590177",
+    "sponsorship": "",
+    "posted": "2026-12-04",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4472634974",
+    "company": "Oracle",
+    "title": "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4472634974",
     "sponsorship": "",
     "posted": "2026-12-04",
     "source": "LinkedIn"
@@ -684,25 +708,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5283460007",
+    "id": "gh-andurilindustries-4263030007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Colorado Springs, Colorado, United States"
+      "Seattle, Washington, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-03",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5155536007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Honolulu, Hawaii, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "Greenhouse"
@@ -720,6 +732,18 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-5311846007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -732,13 +756,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-4263030007",
+    "id": "gh-andurilindustries-5155536007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Seattle, Washington, United States"
+      "Honolulu, Hawaii, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "Greenhouse"
@@ -888,18 +912,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "linkedin-4498111214",
-    "company": "Northrop Grumman",
-    "title": "2027 Associate Embedded Software Engineer Beavercreek Ohio",
-    "locations": [
-      "Beavercreek, OH"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4498111214",
-    "sponsorship": "",
-    "posted": "2026-12-03",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4470007969",
     "company": "ZipRecruiter",
     "title": "Software Engineer - New Grad",
@@ -931,6 +943,30 @@
       "Manassas, VA"
     ],
     "url": "https://www.linkedin.com/jobs/view/4495495862",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4442893738",
+    "company": "Rocket",
+    "title": "Software Engineer I",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4442893738",
+    "sponsorship": "",
+    "posted": "2026-12-03",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490054111",
+    "company": "CDK Global",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490054111",
     "sponsorship": "",
     "posted": "2026-12-03",
     "source": "LinkedIn"
@@ -1138,18 +1174,6 @@
     "sponsorship": "",
     "posted": "2026-12-02",
     "source": "Greenhouse"
-  },
-  {
-    "id": "linkedin-4497875018",
-    "company": "Naval Nuclear Laboratory (FMP)",
-    "title": "Entry Level Computer Engineer/Software Developer",
-    "locations": [
-      "Niskayuna, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4497875018",
-    "sponsorship": "",
-    "posted": "2026-12-02",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-a5b0c457-adcc-42d8-8b16-785d591a20d3",
