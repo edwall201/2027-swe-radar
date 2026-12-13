@@ -1,12 +1,36 @@
 [
   {
-    "id": "linkedin-4501583472",
+    "id": "linkedin-4474852988",
+    "company": "NetJets",
+    "title": "Software Engineer, Associate (NJUS)",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4474852988",
+    "sponsorship": "",
+    "posted": "2026-12-12",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4475714525",
+    "company": "IXL Learning",
+    "title": "Software Engineer, New Grad",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4475714525",
+    "sponsorship": "",
+    "posted": "2026-12-12",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4501580593",
     "company": "CGI",
     "title": "Software Developer \u2013 Entry Level",
     "locations": [
-      "Plymouth Meeting, PA"
+      "New Brunswick, NJ"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4501583472",
+    "url": "https://www.linkedin.com/jobs/view/4501580593",
     "sponsorship": "",
     "posted": "2026-12-12",
     "source": "LinkedIn"
@@ -713,13 +737,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4499116461",
-    "company": "Netic",
-    "title": "Software Engineer, Product (New Grad)",
+    "id": "linkedin-4501558262",
+    "company": "Intuit",
+    "title": "Software Engineer 1",
     "locations": [
-      "San Francisco, CA"
+      "Oakland, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4499116461",
+    "url": "https://www.linkedin.com/jobs/view/4501558262",
     "sponsorship": "",
     "posted": "2026-12-11",
     "source": "LinkedIn"
@@ -732,30 +756,6 @@
       "Beaverton, OR"
     ],
     "url": "https://www.linkedin.com/jobs/view/4497490586",
-    "sponsorship": "",
-    "posted": "2026-12-11",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4458581381",
-    "company": "Choice Hotels International",
-    "title": "Software Engineer 1, Mobile Apps - Kotlin exposure required",
-    "locations": [
-      "Scottsdale, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4458581381",
-    "sponsorship": "",
-    "posted": "2026-12-11",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4476799587",
-    "company": "Garmin",
-    "title": "Software Engineer 1 - Web Applications",
-    "locations": [
-      "Olathe, KS"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4476799587",
     "sponsorship": "",
     "posted": "2026-12-11",
     "source": "LinkedIn"
@@ -792,18 +792,6 @@
       "Shakopee, MN"
     ],
     "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
-    "sponsorship": "Other",
-    "posted": "2026-12-10",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-5dfe46e6-7c04-4dc3-81a2-054b9973ed1e",
-    "company": "Liberty University",
-    "title": "Software Developer 1",
-    "locations": [
-      "Remote in USA"
-    ],
-    "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531",
     "sponsorship": "Other",
     "posted": "2026-12-10",
     "source": "SimplifyJobs"
@@ -872,18 +860,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4475159420",
-    "company": "Cincinnati Children's",
-    "title": "Developer I - Psychiatry",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4475159420",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4498391016",
     "company": "Archer",
     "title": "Associate Application Engineer (2027 Graduates)",
@@ -908,73 +884,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4499768445",
-    "company": "General Dynamics Mission Systems",
-    "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
+    "id": "linkedin-4446630171",
+    "company": "TikTok USDS Joint Venture",
+    "title": "Software Engineer Graduate (Tech and Product, USDS) - 2027 Start",
     "locations": [
-      "Scottsdale, AZ"
+      "San Jose, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4499768445",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4500610208",
-    "company": "Western Alliance Bank",
-    "title": "Engineer I",
-    "locations": [
-      "Columbus, OH"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4500610208",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4467954206",
-    "company": "Komatsu",
-    "title": "Software Engineer I",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4467954206",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4500873420",
-    "company": "REI Systems",
-    "title": "Associate Java Developer",
-    "locations": [
-      "Sterling, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4500873420",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4500669175",
-    "company": "Yardi",
-    "title": "Software Development Engineer I",
-    "locations": [
-      "Oxnard, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4500669175",
-    "sponsorship": "",
-    "posted": "2026-12-10",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4501047167",
-    "company": "Maverick Power",
-    "title": "Junior Software Developer - Research and Development",
-    "locations": [
-      "Plano, TX"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4501047167",
+    "url": "https://www.linkedin.com/jobs/view/4446630171",
     "sponsorship": "",
     "posted": "2026-12-10",
     "source": "LinkedIn"
@@ -1114,78 +1030,6 @@
     "sponsorship": "Other",
     "posted": "2026-12-09",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "linkedin-4480683200",
-    "company": "Boeing",
-    "title": "Software Engineer (Associate or Experienced)",
-    "locations": [
-      "Chantilly, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4480683200",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4465226718",
-    "company": "C3 AI",
-    "title": "Platform Full-Stack Engineer, New Grad 2027",
-    "locations": [
-      "Redwood City, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4465226718",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4485694659",
-    "company": "Amazon",
-    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-    "locations": [
-      "Boston, MA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4485694659",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4492021490",
-    "company": "Amazon",
-    "title": "Software Development Engineer, ROBOTICS - 2027",
-    "locations": [
-      "North Reading, MA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4492021490",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4485689739",
-    "company": "Amazon",
-    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-    "locations": [
-      "East Palo Alto, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4485689739",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4481563708",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4481563708",
-    "sponsorship": "",
-    "posted": "2026-12-09",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-546b6462-6dbf-4660-9844-f0e047196d87",
@@ -1814,18 +1658,6 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
     "sponsorship": "Other",
     "posted": "2026-12-03",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-e3371a03-a4ba-4c42-b10c-9434935a4892",
-    "company": "Niagara Bottling",
-    "title": "Systems Development Engineer 1",
-    "locations": [
-      "Diamond Bar, CA"
-    ],
-    "url": "https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494",
-    "sponsorship": "Other",
-    "posted": "2026-12-02",
     "source": "SimplifyJobs"
   },
   {
@@ -4393,22 +4225,6 @@
     "url": "https://careers.vtgdefense.com/jobs/9669?icims=1",
     "sponsorship": "Other",
     "posted": "2026-10-18",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-d1f50127-9dc7-4b88-a4ae-bffdc7c84812",
-    "company": "Intuit",
-    "title": "Software Engineer 1",
-    "locations": [
-      "Charlotte, NC",
-      "NYC",
-      "Mountain View, CA",
-      "Atlanta, GA",
-      "San Diego, CA"
-    ],
-    "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
-    "sponsorship": "Other",
-    "posted": "2026-10-16",
     "source": "SimplifyJobs"
   },
   {
