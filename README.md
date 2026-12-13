@@ -1,23 +1,42 @@
 # 📡 2027 SWE Radar
 
 Automated daily scanner for **2027 new-grad software engineering** openings.
-Last scan: **2026-12-13** · Tracking **713** matching postings · 🆕 **5** new today
+Last scan: **2026-12-13** · Tracking **728** matching postings · 🆕 **23** new today
 Showing **US** postings, newest first.
 
 ## 🆕 New today
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **NetJets** | Software Engineer, Associate (NJUS) | Columbus, OH | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4474852988) |
-| **IXL Learning** | Software Engineer, New Grad | San Mateo, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4475714525) |
-| **CGI** | Software Developer – Entry Level | New Brunswick, NJ | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501580593) |
-| **Intuit** | Software Engineer 1 | Oakland, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4501558262) |
-| **TikTok USDS Joint Venture** | Software Engineer Graduate (Tech and Product, USDS) - 2027 Start | San Jose, CA | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4446630171) |
+| **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4467882411) |
+| **Deloitte** | Palantir Associate Forward Deployed Engineer - GPS | Arlington, VA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4450663837) |
+| **Deloitte** | Palantir Forward Deployed Engineer - GPS | Arlington, VA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4450675516) |
+| **Brew For Talent** | Forward Deployed Engineer | San Francisco, CA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4499919054) |
+| **Fonzi AI** | Founding Forward Deployed Engineer | New York City Metropolitan Area | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4500930037) |
+| **Fonzi AI** | Forward Deployed Engineer | New York City Metropolitan Area | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4500931000) |
+| **LiveKit** | Forward Deployed Engineer, Spanish/English | Miami, FL | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4457999939) |
+| **World View** | Software Engineer I (Entry Level) | Tucson, AZ | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501735398) |
+| **Oracle** | Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4491945679) |
+| **Circadia Health** | Forward Deployed AI Engineer | Los Angeles, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4488679590) |
+| **Circadia Health** | Forward Deployed AI Engineer | Salt Lake City, UT | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4492845506) |
+| **Sauna.ai** | Forward Deployed Engineer | San Francisco, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501582456) |
+| **Chewy** | Software Engineer I | Plantation, FL | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4492902606) |
+| **Savvy** | Forward Deployed Engineer | New York, NY | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4491652398) |
+| **ConductorAI** | Forward Deployed Software Engineer | Honolulu, HI | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4499782573) |
+| **Scout Global** | Forward Deployed Engineer | New York, United States | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4495726072) |
+| **talentpluto** | Forward Deployed Engineer | San Francisco, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4501502625) |
+| **Blitzy** | Forward Deployed Engineer | Cambridge, MA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4422100443) |
+| **Ivo** | Forward Deployed Engineer | San Francisco, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4499777556) |
+| **Quadric** | Forward Deployed Engineer | United States | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4487524708) |
+| **General Dynamics Mission Systems** | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4499768445) |
+| **Dataminr** | Forward Deployed Engineer | United States | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4474462041) |
+| **Ande** | Software Engineer – Early Career - AI | NYC | 2026-11-07 | [Link](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true) |
 
 ## 🎯 Explicit 2027 openings
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| Oracle | Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4491945679) |
 | DMC Engineering | Entry Level Software Engineer - NC State Spring 2027 | United States | 2026-12-11 | [Link](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008) |
 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA; Chicago, IL | 2026-12-11 | [Link](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) |
 | Anduril | 2027 Early Career Electrical Engineer | Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States | 2026-12-11 | [Link](https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007) |
@@ -44,11 +63,7 @@ Showing **US** postings, newest first.
 | Anduril | Winter 2027 Systems Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-11 | [Link](https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007) |
 | Anduril | Winter 2027 Test & Evaluation Engineer Co-op | Costa Mesa, California, United States | 2026-12-11 | [Link](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007) |
 | TikTok USDS Joint Venture | Software Engineer Graduate (Tech and Product, USDS) - 2027 Start | Seattle, WA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4446613511) |
-| Textron | 2027 - Software Engineer (Sea Systems) - Hunt Valley, MD | Hunt Valley, MD | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4500199887) |
-| BAE Systems, Inc. | 2027 Entry Level Software Engineer | San Diego, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4465215805) |
-| Archer | Associate Application Engineer (2027 Graduates) | McLean, VA | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4498391016) |
 | NOV | Associate Software Engineer - Pathway (June 2027 & January 2027) | Houston, TX | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4465927340) |
-| TikTok USDS Joint Venture | Software Engineer Graduate (Tech and Product, USDS) - 2027 Start | San Jose, CA | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4446630171) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Houston, TX | 2026-12-08 | [Link](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) |
 | Atlassian | Machine Learning Engineer - 2027 Graduate | Seattle, WA | 2026-09-24 | [Link](https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job) |
 | C3.ai | Forward Deployed Engineer New Grad - 2027 | Redwood City, CA | 2026-09-14 | [Link](https://c3.ai/job-description/8804558002?gh_jid=8804558002) |
@@ -66,9 +81,19 @@ Showing **US** postings, newest first.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| Wolverine Trading | Entry Level C++ Software Engineer | Chicago, IL | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4467882411) |
+| Deloitte | Palantir Associate Forward Deployed Engineer - GPS | Arlington, VA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4450663837) |
+| Deloitte | Palantir Forward Deployed Engineer - GPS | Arlington, VA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4450675516) |
+| Brew For Talent | Forward Deployed Engineer | San Francisco, CA | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4499919054) |
+| Fonzi AI | Founding Forward Deployed Engineer | New York City Metropolitan Area | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4500930037) |
+| Fonzi AI | Forward Deployed Engineer | New York City Metropolitan Area | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4500931000) |
+| LiveKit | Forward Deployed Engineer, Spanish/English | Miami, FL | 2026-12-13 | [Link](https://www.linkedin.com/jobs/view/4457999939) |
 | NetJets | Software Engineer, Associate (NJUS) | Columbus, OH | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4474852988) |
-| IXL Learning | Software Engineer, New Grad | San Mateo, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4475714525) |
-| CGI | Software Developer – Entry Level | New Brunswick, NJ | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501580593) |
+| World View | Software Engineer I (Entry Level) | Tucson, AZ | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501735398) |
+| Oracle | Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4491945679) |
+| Circadia Health | Forward Deployed AI Engineer | Los Angeles, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4488679590) |
+| Circadia Health | Forward Deployed AI Engineer | Salt Lake City, UT | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4492845506) |
+| Sauna.ai | Forward Deployed Engineer | San Francisco, CA | 2026-12-12 | [Link](https://www.linkedin.com/jobs/view/4501582456) |
 | Sonova | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | 2026-12-11 | [Link](https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors) |
 | Entrust | AI Software Developer 1 | Shakopee, MN | 2026-12-11 | [Link](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | Medline | Associate Engineer Gross Margin Improvement | Alpharetta, GA | 2026-12-11 | [Link](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/MFG---Alpharetta-GA/Associate-Engineer-Gross-Margin-Improvement_R2624464) |
@@ -125,10 +150,15 @@ Showing **US** postings, newest first.
 | TikTok USDS Joint Venture | Software Engineer Graduate (Tech and Product, USDS) - 2027 Start | Seattle, WA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4446613511) |
 | Emonics LLC | Backend Python Developer - Entry Level | Pittsburgh, PA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4500143471) |
 | Emonics LLC | Associate Software Engineer | Cincinnati, OH | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4500140723) |
-| Textron | 2027 - Software Engineer (Sea Systems) - Hunt Valley, MD | Hunt Valley, MD | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4500199887) |
-| BAE Systems, Inc. | 2027 Entry Level Software Engineer | San Diego, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4465215805) |
-| Intuit | Software Engineer 1 | Oakland, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4501558262) |
 | Nike | Software Engineer I | Beaverton, OR | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4497490586) |
+| Chewy | Software Engineer I | Plantation, FL | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4492902606) |
+| Savvy | Forward Deployed Engineer | New York, NY | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4491652398) |
+| ConductorAI | Forward Deployed Software Engineer | Honolulu, HI | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4499782573) |
+| Scout Global | Forward Deployed Engineer | New York, United States | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4495726072) |
+| talentpluto | Forward Deployed Engineer | San Francisco, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4501502625) |
+| Blitzy | Forward Deployed Engineer | Cambridge, MA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4422100443) |
+| Ivo | Forward Deployed Engineer | San Francisco, CA | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4499777556) |
+| Quadric | Forward Deployed Engineer | United States | 2026-12-11 | [Link](https://www.linkedin.com/jobs/view/4487524708) |
 | Oracle | Application Software Engineer 1 | United States | 2026-12-10 | [Link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | 2026-12-10 | [Link](https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false) |
 | Entrust | Software Developer 1 | Shakopee, MN | 2026-12-10 | [Link](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |
@@ -137,9 +167,9 @@ Showing **US** postings, newest first.
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL | 2026-12-10 | [Link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
 | Marvell | Digital IC Design Engineer – Early Career | Westborough, MA | 2026-12-10 | [Link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) |
 | Gauntlet Networks | Quant Developer – Early Career | LA; Remote in USA | 2026-12-10 | [Link](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
-| Archer | Associate Application Engineer (2027 Graduates) | McLean, VA | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4498391016) |
 | NOV | Associate Software Engineer - Pathway (June 2027 & January 2027) | Houston, TX | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4465927340) |
-| TikTok USDS Joint Venture | Software Engineer Graduate (Tech and Product, USDS) - 2027 Start | San Jose, CA | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4446630171) |
+| General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4499768445) |
+| Dataminr | Forward Deployed Engineer | United States | 2026-12-10 | [Link](https://www.linkedin.com/jobs/view/4474462041) |
 | NewsBreak | Data Infra Engineer New Grad | Mountain View, CA | 2026-12-09 | [Link](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) |
 | NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA | 2026-12-09 | [Link](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) |
 | Life Fitness | Software Engineer 1 | Schaumburg, IL | 2026-12-09 | [Link](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378) |
@@ -317,6 +347,7 @@ Showing **US** postings, newest first.
 | Shield AI | Engineer 2 New Grad - Multiple Teams | Washington, DC | 2026-11-08 | [Link](https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0/application?embed=true) |
 | Shield AI | Software Engineer 1 New Grad - Software - Autonomy Capabilities | United States | 2026-11-08 | [Link](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true) |
 | Shield AI | Engineer 1 New Grad - Software - Autonomous Pilot Integration | Washington, DC | 2026-11-08 | [Link](https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f/application?embed=true) |
+| Ande | Software Engineer – Early Career - AI | NYC | 2026-11-07 | [Link](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true) |
 | Sopra Steria | FPGA Verification Engineer – Entry Level | East Hartford, CT | 2026-11-06 | [Link](https://jobs.smartrecruiters.com/SopraSteria1/744000160220699) |
 | Chewy | Software Engineer 1 - Full Stack - Promotions | Boston, MA | 2026-11-06 | [Link](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442) |
 | Zeiss | Associate Test Engineer 1 | Dublin, CA | 2026-11-06 | [Link](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Dublin-CA/Associate-Test-Engineer-Lvl-1-CW_JR_1054482) |
@@ -411,7 +442,6 @@ Showing **US** postings, newest first.
 | C3.ai | Forward Deployed Engineer New Grad - Federal | Tysons, VA | 2026-10-19 | [Link](https://c3.ai/job-description/8900477002?gh_jid=8900477002) |
 | Palantir | Software Engineer, New Grad - Query Engines | New York, NY | 2026-10-19 | [Link](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) |
 | VTG | Junior Software Engineer | Hanover, MD | 2026-10-18 | [Link](https://careers.vtgdefense.com/jobs/9669?icims=1) |
-| Northrop Grumman | Associate Software Engineer - Pathways | Dulles, VA | 2026-10-16 | [Link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499) |
 | SirenOpt | Software Engineer - Early Career - C++ & Systems | San Leandro, CA | 2026-10-15 | [Link](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) |
 | Arcfield | Software Engineer 1 | Rome, NY | 2026-10-15 | [Link](https://careers.arcfield.com/jobs/8780?icims=1) |
 | Micron Technology | Computer Engineer New Grad - Central Engineering | Boise, ID | 2026-10-15 | [Link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) |
