@@ -1,24 +1,48 @@
 [
   {
-    "id": "linkedin-4479762098",
-    "company": "Ascend Analytics",
-    "title": "Junior Software Engineer",
+    "id": "simplify-d47aed2b-a792-486b-be48-a1105a9843bd",
+    "company": "General Dynamics Information Technology",
+    "title": "AI Engineer Associate",
     "locations": [
-      "Boulder, CO"
+      "Falls Church, VA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4479762098",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+    "sponsorship": "Other",
+    "posted": "2026-12-19",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4470483355",
+    "company": "Authentic",
+    "title": "New Grad Software Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4470483355",
     "sponsorship": "",
     "posted": "2026-12-19",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4504306851",
-    "company": "CGI",
-    "title": "Software Developer \u2013 Entry Level",
+    "id": "linkedin-4488061123",
+    "company": "StubHub",
+    "title": "Software Engineer I (New Grad) - Consumer Experience",
     "locations": [
-      "Charlotte, NC"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504306851",
+    "url": "https://www.linkedin.com/jobs/view/4488061123",
+    "sponsorship": "",
+    "posted": "2026-12-19",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4461512347",
+    "company": "Honeywell Aerospace",
+    "title": "Software Engineering Full Time Employee - Recent Grad 2027",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4461512347",
     "sponsorship": "",
     "posted": "2026-12-19",
     "source": "LinkedIn"
@@ -187,13 +211,13 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4502072697",
-    "company": "Northrop Grumman",
-    "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
+    "id": "linkedin-4502934662",
+    "company": "Emonics LLC",
+    "title": "Associate Software Engineer",
     "locations": [
-      "Manhattan Beach, CA"
+      "Miami, FL"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4502072697",
+    "url": "https://www.linkedin.com/jobs/view/4502934662",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -211,13 +235,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4502934662",
-    "company": "Emonics LLC",
-    "title": "Associate Software Engineer",
+    "id": "linkedin-4504183194",
+    "company": "Hedge Specialty | Better, faster, & cheaper insurance",
+    "title": "Software Engineer, New Grad",
     "locations": [
-      "Miami, FL"
+      "San Francisco, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4502934662",
+    "url": "https://www.linkedin.com/jobs/view/4504183194",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502948175",
+    "company": "Emonics LLC",
+    "title": "Backend Python Developer - Entry Level",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502948175",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -235,61 +271,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4503940269",
-    "company": "HCA Healthcare",
-    "title": "Associate Software Engineer",
+    "id": "linkedin-4504131035",
+    "company": "SpaceX",
+    "title": "New Graduate Engineer, Aerospace Software (Starfall)",
     "locations": [
-      "Nashville, TN"
+      "Hawthorne, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4503940269",
+    "url": "https://www.linkedin.com/jobs/view/4504131035",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4502070491",
-    "company": "Roseland Resources",
-    "title": "Junior Software Engineer",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502070491",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4476691309",
-    "company": "BAE Systems, Inc.",
+    "id": "linkedin-4504178611",
+    "company": "Amentum",
     "title": "Entry Level Software Engineer",
     "locations": [
-      "Wayne, NJ"
+      "Dahlgren, VA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4476691309",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502554392",
-    "company": "Mastercard",
-    "title": "Software Engineer I",
-    "locations": [
-      "O'Fallon, MO"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502554392",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502959371",
-    "company": "Northwestern Memorial Hospital",
-    "title": "Software Developer Associate",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502959371",
+    "url": "https://www.linkedin.com/jobs/view/4504178611",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -307,13 +307,97 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4504178611",
-    "company": "Amentum",
+    "id": "linkedin-4502086797",
+    "company": "TalentHop",
+    "title": "Software Engineer I (remote)",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502086797",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502959371",
+    "company": "Northwestern Memorial Hospital",
+    "title": "Software Developer Associate",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502959371",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4503940269",
+    "company": "HCA Healthcare",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4503940269",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502554392",
+    "company": "Mastercard",
+    "title": "Software Engineer I",
+    "locations": [
+      "O'Fallon, MO"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502554392",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504125005",
+    "company": "BNY",
+    "title": "Associate, Full-Stack Engineer",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504125005",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4476691309",
+    "company": "BAE Systems, Inc.",
     "title": "Entry Level Software Engineer",
     "locations": [
-      "Dahlgren, VA"
+      "Wayne, NJ"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504178611",
+    "url": "https://www.linkedin.com/jobs/view/4476691309",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4497805013",
+    "company": "SpaceX",
+    "title": "New Graduate Engineer, Software (Starfall)",
+    "locations": [
+      "Hawthorne, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4497805013",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502070491",
+    "company": "Roseland Resources",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502070491",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -393,18 +477,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-da08effa-ea64-4554-ab15-72243afe5d05",
-    "company": "Renesas Electronics",
-    "title": "Associate Validation Engineer",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167681699",
-    "sponsorship": "Other",
-    "posted": "2026-12-17",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
     "company": "EXL",
     "title": "Junior Software Developer",
@@ -460,18 +532,6 @@
       "Beaverton, OR"
     ],
     "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
-    "sponsorship": "Other",
-    "posted": "2026-12-17",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-980ed502-f363-42b2-8a4e-e89f41783125",
-    "company": "Tyson Foods",
-    "title": "Data Engineer 1",
-    "locations": [
-      "Springdale, AR"
-    ],
-    "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
     "sponsorship": "Other",
     "posted": "2026-12-17",
     "source": "SimplifyJobs"
@@ -562,18 +622,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "linkedin-4493424976",
-    "company": "Nominal",
-    "title": "Mission Dev Engineer, U.S. Government - New Grad (Summer 2027)",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4493424976",
-    "sponsorship": "",
-    "posted": "2026-12-17",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4502010378",
     "company": "IBM",
     "title": "Entry Level Software Developer-Tucson-AZ",
@@ -586,25 +634,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4449548361",
-    "company": "TikTok USDS Joint Venture",
-    "title": "Software Engineer Graduate (Search) - 2027 Start",
+    "id": "linkedin-4502032406",
+    "company": "Northwestern Medicine",
+    "title": "Software Developer Associate",
     "locations": [
-      "San Jose, CA"
+      "Chicago, IL"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4449548361",
-    "sponsorship": "",
-    "posted": "2026-12-17",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4486560693",
-    "company": "Twitch",
-    "title": "Software Dev Engineer I - Security Platform",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4486560693",
+    "url": "https://www.linkedin.com/jobs/view/4502032406",
     "sponsorship": "",
     "posted": "2026-12-17",
     "source": "LinkedIn"
@@ -622,13 +658,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4503785044",
-    "company": "Honeywell Aerospace",
-    "title": "Software Engineer I",
+    "id": "linkedin-4493424976",
+    "company": "Nominal",
+    "title": "Mission Dev Engineer, U.S. Government - New Grad (Summer 2027)",
     "locations": [
-      "Clearwater, FL"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4503785044",
+    "url": "https://www.linkedin.com/jobs/view/4493424976",
+    "sponsorship": "",
+    "posted": "2026-12-17",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4486560693",
+    "company": "Twitch",
+    "title": "Software Dev Engineer I - Security Platform",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4486560693",
     "sponsorship": "",
     "posted": "2026-12-17",
     "source": "LinkedIn"
@@ -730,18 +778,6 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4503045418",
-    "company": "MITRE",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "McLean, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4503045418",
-    "sponsorship": "",
-    "posted": "2026-12-16",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4503083634",
     "company": "L3Harris Technologies",
     "title": "Associate, Software Engineer",
@@ -749,42 +785,6 @@
       "Salt Lake City, UT"
     ],
     "url": "https://www.linkedin.com/jobs/view/4503083634",
-    "sponsorship": "",
-    "posted": "2026-12-16",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4494395567",
-    "company": "Ryan",
-    "title": "Full Stack AI Engineer - May 2027 Grads",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4494395567",
-    "sponsorship": "",
-    "posted": "2026-12-16",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4494386887",
-    "company": "Ryan",
-    "title": "Full Stack AI Engineer - May 2027 Grads",
-    "locations": [
-      "Houston, TX"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4494386887",
-    "sponsorship": "",
-    "posted": "2026-12-16",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502310220",
-    "company": "Republic Services",
-    "title": "Full Stack Engineer I",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502310220",
     "sponsorship": "",
     "posted": "2026-12-16",
     "source": "LinkedIn"
@@ -1098,18 +1098,6 @@
       "Laurel, MD"
     ],
     "url": "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us",
-    "sponsorship": "Other",
-    "posted": "2026-12-14",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-ca5baefd-cc9b-4f56-b954-3f1f9b43338e",
-    "company": "Northrop Grumman",
-    "title": "Associate Software Systems Engineer - Engineering Knowledge Systems",
-    "locations": [
-      "Linthicum Heights, MD"
-    ],
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
     "sponsorship": "Other",
     "posted": "2026-12-14",
     "source": "SimplifyJobs"
@@ -1540,13 +1528,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5155536007",
+    "id": "gh-andurilindustries-5311846007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Honolulu, Hawaii, United States"
+      "Anchorage, Alaska, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-11",
     "source": "Greenhouse"
@@ -1564,13 +1552,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5311846007",
+    "id": "gh-andurilindustries-5155536007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Anchorage, Alaska, United States"
+      "Honolulu, Hawaii, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
     "sponsorship": "",
     "posted": "2026-12-11",
     "source": "Greenhouse"
@@ -7726,18 +7714,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-e2dbbfb0-5164-4098-99ba-6fc554978c24",
-    "company": "Bridger",
-    "title": "Early Career Product Engineer",
-    "locations": [
-      "NYC"
-    ],
-    "url": "https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true",
-    "sponsorship": "Other",
-    "posted": "2026-07-23",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-fabf124a-32b2-45ba-bffe-d3084937296a",
     "company": "Cerebras",
     "title": "Kernel Engineer New Grad",
@@ -7867,30 +7843,6 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Sr-Design-Engineer--DEG-Design-Method_JR104060",
     "sponsorship": "Other",
     "posted": "2026-07-20",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-a6aaef17-692b-47d3-b343-0592b9b8d586",
-    "company": "The Boeing Company",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "Omaha, NE"
-    ],
-    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Omaha-NE/Software-Engineer_JR2026517990-1",
-    "sponsorship": "Other",
-    "posted": "2026-07-18",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-2254ac53-779c-4e35-af27-c955600704ba",
-    "company": "The Boeing Company",
-    "title": "Associate Software Engineer",
-    "locations": [
-      "Omaha, NE"
-    ],
-    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Omaha-NE/Software-Engineer_JR2026517990",
-    "sponsorship": "Other",
-    "posted": "2026-07-18",
     "source": "SimplifyJobs"
   },
   {
