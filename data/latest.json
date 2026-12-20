@@ -12,6 +12,54 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "linkedin-4480515600",
+    "company": "Intuit",
+    "title": "Software Engineer 1",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4480515600",
+    "sponsorship": "",
+    "posted": "2026-12-20",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504502286",
+    "company": "Fonzi AI",
+    "title": "Founding Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504502286",
+    "sponsorship": "",
+    "posted": "2026-12-20",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504500395",
+    "company": "Fonzi AI",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504500395",
+    "sponsorship": "",
+    "posted": "2026-12-20",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504391511",
+    "company": "Parambil",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504391511",
+    "sponsorship": "",
+    "posted": "2026-12-20",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-d47aed2b-a792-486b-be48-a1105a9843bd",
     "company": "General Dynamics Information Technology",
     "title": "AI Engineer Associate",
@@ -70,6 +118,42 @@
       "Washington, DC"
     ],
     "url": "https://www.linkedin.com/jobs/view/4504339417",
+    "sponsorship": "",
+    "posted": "2026-12-19",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504306851",
+    "company": "CGI",
+    "title": "Software Developer \u2013 Entry Level",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504306851",
+    "sponsorship": "",
+    "posted": "2026-12-19",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4479762098",
+    "company": "Ascend Analytics",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4479762098",
+    "sponsorship": "",
+    "posted": "2026-12-19",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4420697363",
+    "company": "Deloitte",
+    "title": "Palantir Forward Deployed Engineer - GPS",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4420697363",
     "sponsorship": "",
     "posted": "2026-12-19",
     "source": "LinkedIn"
@@ -250,25 +334,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4502948175",
-    "company": "Emonics LLC",
-    "title": "Backend Python Developer - Entry Level",
+    "id": "linkedin-4434138603",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, New Grad",
     "locations": [
-      "Indianapolis, IN"
+      "New York, NY"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4502948175",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502959371",
-    "company": "Northwestern Memorial Hospital",
-    "title": "Software Developer Associate",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502959371",
+    "url": "https://www.linkedin.com/jobs/view/4434138603",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -286,6 +358,18 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4502948175",
+    "company": "Emonics LLC",
+    "title": "Backend Python Developer - Entry Level",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502948175",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4478483527",
     "company": "Delta Air Lines",
     "title": "Associate Software Development Engineer",
@@ -298,37 +382,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4504131035",
-    "company": "SpaceX",
-    "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+    "id": "linkedin-4504178611",
+    "company": "Amentum",
+    "title": "Entry Level Software Engineer",
     "locations": [
-      "Hawthorne, CA"
+      "Dahlgren, VA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504131035",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502086797",
-    "company": "TalentHop",
-    "title": "Software Engineer I (remote)",
-    "locations": [
-      "United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502086797",
-    "sponsorship": "",
-    "posted": "2026-12-18",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4502065514",
-    "company": "Nike",
-    "title": "Software Engineer I",
-    "locations": [
-      "Beaverton, OR"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4502065514",
+    "url": "https://www.linkedin.com/jobs/view/4504178611",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -346,6 +406,42 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4502086797",
+    "company": "TalentHop",
+    "title": "Software Engineer I (remote)",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502086797",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502988660",
+    "company": "Ryan",
+    "title": "Full Stack AI Engineer - May 2027 Grads",
+    "locations": [
+      "New York, United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502988660",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502517589",
+    "company": "TalentHop",
+    "title": "Software Engineer (Early Career)",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502517589",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4503940269",
     "company": "HCA Healthcare",
     "title": "Associate Software Engineer",
@@ -353,6 +449,18 @@
       "Nashville, TN"
     ],
     "url": "https://www.linkedin.com/jobs/view/4503940269",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502959371",
+    "company": "Northwestern Memorial Hospital",
+    "title": "Software Developer Associate",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502959371",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -370,13 +478,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4434138603",
-    "company": "Palantir Technologies",
-    "title": "Software Engineer, New Grad",
+    "id": "linkedin-4476691309",
+    "company": "BAE Systems, Inc.",
+    "title": "Entry Level Software Engineer",
     "locations": [
-      "New York, NY"
+      "Wayne, NJ"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4434138603",
+    "url": "https://www.linkedin.com/jobs/view/4476691309",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -394,13 +502,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4504178611",
-    "company": "Amentum",
-    "title": "Entry Level Software Engineer",
+    "id": "linkedin-4469676076",
+    "company": "Conversion",
+    "title": "Forward Deployed Engineer",
     "locations": [
-      "Dahlgren, VA"
+      "San Francisco, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504178611",
+    "url": "https://www.linkedin.com/jobs/view/4469676076",
+    "sponsorship": "",
+    "posted": "2026-12-18",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4502561545",
+    "company": "Staffing Professors LLC",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502561545",
     "sponsorship": "",
     "posted": "2026-12-18",
     "source": "LinkedIn"
@@ -637,6 +757,18 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4502032406",
+    "company": "Northwestern Medicine",
+    "title": "Software Developer Associate",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4502032406",
+    "sponsorship": "",
+    "posted": "2026-12-17",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4486555733",
     "company": "Twitch",
     "title": "Software Dev Engineer I - Security Platform",
@@ -649,13 +781,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4502032406",
-    "company": "Northwestern Medicine",
-    "title": "Software Developer Associate",
+    "id": "linkedin-4486560693",
+    "company": "Twitch",
+    "title": "Software Dev Engineer I - Security Platform",
     "locations": [
-      "Chicago, IL"
+      "San Francisco, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4502032406",
+    "url": "https://www.linkedin.com/jobs/view/4486560693",
+    "sponsorship": "",
+    "posted": "2026-12-17",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4503785044",
+    "company": "Honeywell Aerospace",
+    "title": "Software Engineer I",
+    "locations": [
+      "Clearwater, FL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4503785044",
     "sponsorship": "",
     "posted": "2026-12-17",
     "source": "LinkedIn"
@@ -2362,18 +2506,6 @@
       "Sunnyvale, CA"
     ],
     "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true",
-    "sponsorship": "Other",
-    "posted": "2026-12-01",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-30d421c1-f252-4d69-9998-3be162101161",
-    "company": "NewsBreak",
-    "title": "Data Infrastructure Engineer New Grad",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
     "sponsorship": "Other",
     "posted": "2026-12-01",
     "source": "SimplifyJobs"
