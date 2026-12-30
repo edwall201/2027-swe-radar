@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify-64ef8b1a-e8d3-473b-965e-817ff23e1568",
+    "company": "IBM",
+    "title": "Associate Data Engineer - AI & Analytics",
+    "locations": [
+      "Monroe, LA"
+    ],
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114",
+    "sponsorship": "Other",
+    "posted": "2026-12-30",
+    "source": "SimplifyJobs"
+  },
+  {
     "id": "simplify-4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
     "company": "Treatspace",
     "title": "Associate Full-Stack Product Engineer",
@@ -266,6 +278,18 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "simplify-de42d279-b3e2-46ae-a6a7-dd89840f4eba",
+    "company": "Ventura Foods",
+    "title": "Associate AI Engineer",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
+    "sponsorship": "Other",
+    "posted": "2026-12-29",
+    "source": "SimplifyJobs"
+  },
+  {
     "id": "linkedin-4355383969",
     "company": "Perpay Inc.",
     "title": "Software Engineer, New Grad",
@@ -290,6 +314,18 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4506252718",
+    "company": "Together AI",
+    "title": "Software Engineer, New Grad (2027)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4506252718",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4506238758",
     "company": "Emonics LLC",
     "title": "Associate Software Engineer",
@@ -297,6 +333,66 @@
       "Sacramento, CA"
     ],
     "url": "https://www.linkedin.com/jobs/view/4506238758",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4475057365",
+    "company": "ByteDance",
+    "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4475057365",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4499242430",
+    "company": "Shield",
+    "title": "Engineer I, Software Integration - New Grad - 6214",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4499242430",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4498660598",
+    "company": "Morgan Stanley",
+    "title": "Associate, Software Engineer",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4498660598",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4499455581",
+    "company": "Built",
+    "title": "Software Engineer I - Internal Tooling",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4499455581",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4493699480",
+    "company": "QuikTrip",
+    "title": "Software Engineer I",
+    "locations": [
+      "Tulsa, OK"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4493699480",
     "sponsorship": "",
     "posted": "2026-12-29",
     "source": "LinkedIn"
@@ -351,6 +447,78 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "linkedin-4504765359",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer Associate- Early Career",
+    "locations": [
+      "Owego, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504765359",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4434155092",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, New Grad - Production Infrastructure",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4434155092",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504799303",
+    "company": "Ladders",
+    "title": "Software Engineer, New Grad",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504799303",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4446745306",
+    "company": "Nooks",
+    "title": "Software Engineer, New Grad",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4446745306",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504761544",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer Associate- Early Career",
+    "locations": [
+      "Owego, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504761544",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504765478",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer - Early Career",
+    "locations": [
+      "Littleton, CO"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504765478",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-db113000-3723-471f-b155-58369f70308f",
     "company": "LG Energy Solution",
     "title": "Engineer 1 - ESS Development",
@@ -394,6 +562,42 @@
       "Los Angeles, CA"
     ],
     "url": "https://www.linkedin.com/jobs/view/4463956792",
+    "sponsorship": "",
+    "posted": "2026-12-27",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490793960",
+    "company": "Shield",
+    "title": "Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490793960",
+    "sponsorship": "",
+    "posted": "2026-12-27",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4467330486",
+    "company": "Nominal",
+    "title": "Mission Dev Engineer - New Grad (Summer 2027)",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4467330486",
+    "sponsorship": "",
+    "posted": "2026-12-27",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4475054517",
+    "company": "ByteDance",
+    "title": "Software Development Engineer Graduate (Intent-Based Networking) - 2027 Start",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4475054517",
     "sponsorship": "",
     "posted": "2026-12-27",
     "source": "LinkedIn"
@@ -1286,18 +1490,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-3ceff15f-0648-481f-9be7-345057341b40",
-    "company": "GreatAmerica Financial Services",
-    "title": "Software Engineer 1",
-    "locations": [
-      "Cedar Rapids, IA"
-    ],
-    "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
-    "sponsorship": "Other",
-    "posted": "2026-12-23",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-ff8a0e8f-352d-4cc4-938c-b9973e245bef",
     "company": "Genuine Parts Company",
     "title": "Software Engineer 1",
@@ -1701,13 +1893,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5283460007",
+    "id": "gh-andurilindustries-5304081007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Colorado Springs, Colorado, United States"
+      "Washington, District of Columbia, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -1720,6 +1912,18 @@
       "Honolulu, Hawaii, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -1744,18 +1948,6 @@
       "Anchorage, Alaska, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5304081007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Washington, District of Columbia, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -2729,18 +2921,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-00b39a87-5df5-487a-9cbd-e3260c8ae36a",
-    "company": "Coats",
-    "title": "Embedded Software Engineer 1",
-    "locations": [
-      "La Vergne, TN"
-    ],
-    "url": "https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I",
-    "sponsorship": "Other",
-    "posted": "2026-12-14",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-e974c8fa-edac-4d4d-b353-93517a4a1933",
     "company": "Micron Technology",
     "title": "Mixed Signal Design Engineer New Grad - HBM",
@@ -3300,18 +3480,6 @@
       "Bastrop, TX"
     ],
     "url": "https://boards.greenhouse.io/spacex/jobs/8930370002",
-    "sponsorship": "Other",
-    "posted": "2026-12-07",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-c36a93cb-1d62-4d09-8c75-624edc803b38",
-    "company": "Deluxe",
-    "title": "Associate Data Engineer",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
     "sponsorship": "Other",
     "posted": "2026-12-07",
     "source": "SimplifyJobs"
