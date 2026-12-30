@@ -12,6 +12,54 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "simplify-a7356883-dca6-4a9d-9897-e0de62085ef3",
+    "company": "Qualis",
+    "title": "Early Career Electrical Design Engineer",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98",
+    "sponsorship": "Other",
+    "posted": "2026-12-30",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4505332970",
+    "company": "eGourmet Solutions Inc.",
+    "title": "Junior Software Developer",
+    "locations": [
+      "Kansas City, KS"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4505332970",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490103280",
+    "company": "Shield",
+    "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490103280",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507339503",
+    "company": "EngRadar",
+    "title": "Associate, Full-Stack Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507339503",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
     "company": "Treatspace",
     "title": "Associate Full-Stack Product Engineer",
@@ -314,18 +362,6 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4506252718",
-    "company": "Together AI",
-    "title": "Software Engineer, New Grad (2027)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4506252718",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4506238758",
     "company": "Emonics LLC",
     "title": "Associate Software Engineer",
@@ -350,18 +386,6 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4499242430",
-    "company": "Shield",
-    "title": "Engineer I, Software Integration - New Grad - 6214",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4499242430",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4498660598",
     "company": "Morgan Stanley",
     "title": "Associate, Software Engineer",
@@ -374,6 +398,18 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4499242430",
+    "company": "Shield",
+    "title": "Engineer I, Software Integration - New Grad - 6214",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4499242430",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4499455581",
     "company": "Built",
     "title": "Software Engineer I - Internal Tooling",
@@ -381,18 +417,6 @@
       "Nashville, TN"
     ],
     "url": "https://www.linkedin.com/jobs/view/4499455581",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4493699480",
-    "company": "QuikTrip",
-    "title": "Software Engineer I",
-    "locations": [
-      "Tulsa, OK"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4493699480",
     "sponsorship": "",
     "posted": "2026-12-29",
     "source": "LinkedIn"
@@ -447,54 +471,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4504765359",
-    "company": "Lockheed Martin",
-    "title": "Software Engineer Associate- Early Career",
-    "locations": [
-      "Owego, NY"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4504765359",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4434155092",
-    "company": "Palantir Technologies",
-    "title": "Software Engineer, New Grad - Production Infrastructure",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4434155092",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4504799303",
-    "company": "Ladders",
-    "title": "Software Engineer, New Grad",
-    "locations": [
-      "United States"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4504799303",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4446745306",
-    "company": "Nooks",
-    "title": "Software Engineer, New Grad",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4446745306",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4504761544",
     "company": "Lockheed Martin",
     "title": "Software Engineer Associate- Early Career",
@@ -507,13 +483,25 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4504765478",
-    "company": "Lockheed Martin",
-    "title": "Software Engineer - Early Career",
+    "id": "linkedin-4475060264",
+    "company": "ByteDance",
+    "title": "Software Engineer Graduate (Traffic Infrastructure)- 2027 Start",
     "locations": [
-      "Littleton, CO"
+      "San Jose, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504765478",
+    "url": "https://www.linkedin.com/jobs/view/4475060264",
+    "sponsorship": "",
+    "posted": "2026-12-28",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4434155092",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, New Grad - Production Infrastructure",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4434155092",
     "sponsorship": "",
     "posted": "2026-12-28",
     "source": "LinkedIn"
@@ -555,54 +543,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4463956792",
-    "company": "Nominal",
-    "title": "Software Engineer - New Grad (Summer 2027)",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4463956792",
-    "sponsorship": "",
-    "posted": "2026-12-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4490793960",
-    "company": "Shield",
-    "title": "Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4490793960",
-    "sponsorship": "",
-    "posted": "2026-12-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4467330486",
-    "company": "Nominal",
-    "title": "Mission Dev Engineer - New Grad (Summer 2027)",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4467330486",
-    "sponsorship": "",
-    "posted": "2026-12-27",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4475054517",
-    "company": "ByteDance",
-    "title": "Software Development Engineer Graduate (Intent-Based Networking) - 2027 Start",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4475054517",
-    "sponsorship": "",
-    "posted": "2026-12-27",
-    "source": "LinkedIn"
-  },
-  {
     "id": "simplify-863abfef-10be-430a-ae97-2bf97c4ad1e9",
     "company": "TSMC",
     "title": "AI Forward Deployed Engineer",
@@ -634,18 +574,6 @@
       "Cincinnati, OH"
     ],
     "url": "https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors",
-    "sponsorship": "Other",
-    "posted": "2026-12-26",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-fa3903bb-95ee-42db-b796-8a6db36d62ee",
-    "company": "Safari Circuits",
-    "title": "Web Application Developer 1 - Army Logistics",
-    "locations": [
-      "Huntsville, AL"
-    ],
-    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112",
     "sponsorship": "Other",
     "posted": "2026-12-26",
     "source": "SimplifyJobs"
@@ -1063,18 +991,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-488496a3-f2ec-4dad-a034-1d4900ed9180",
-    "company": "Lockheed Martin",
-    "title": "Associate Systems Integration Engineer",
-    "locations": [
-      "Grand Prairie, TX"
-    ],
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828960",
-    "sponsorship": "Other",
-    "posted": "2026-12-25",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-b7a61548-f060-43ea-9a4c-8a239c11d33b",
     "company": "Lockheed Martin",
     "title": "Software Engineer Associate - RMS Core",
@@ -1393,18 +1309,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-42a06841-fb86-40b0-8e14-39d18fd989ca",
-    "company": "Gainwell Technologies",
-    "title": "Associate Software Developer",
-    "locations": [
-      "Remote in USA"
-    ],
-    "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
-    "sponsorship": "Other",
-    "posted": "2026-12-24",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-c09a7d6a-caaa-4820-98b7-82469a8a1b19",
     "company": "Decision Technologies",
     "title": "Junior Software Engineer",
@@ -1552,18 +1456,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-ccc52ef8-ea4c-4073-a469-c0b0705e9545",
-    "company": "L3Harris Technologies",
-    "title": "Associate Integration and Test Engineer",
-    "locations": [
-      "Palm Bay, FL"
-    ],
-    "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Integration-&-Test-Engineer-FL-32905/1460770100/?ats=successfactors",
-    "sponsorship": "Other",
-    "posted": "2026-12-22",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-f611ea58-154b-46b4-b432-75ce50130362",
     "company": "Amazon",
     "title": "Software Engineer Early Career - AWS Data Services",
@@ -1599,18 +1491,6 @@
       "West Palm Beach, FL"
     ],
     "url": "https://zendrop.bamboohr.com/careers/53/",
-    "sponsorship": "Other",
-    "posted": "2026-12-22",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-18acb3ba-d391-4e79-9cb3-69d162301d5a",
-    "company": "Iowa State University",
-    "title": "Software Developer 1",
-    "locations": [
-      "Ames, IA"
-    ],
-    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
     "sponsorship": "Other",
     "posted": "2026-12-22",
     "source": "SimplifyJobs"
@@ -1893,6 +1773,30 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5311846007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Anchorage, Alaska, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-5304081007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1917,18 +1821,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5283460007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Colorado Springs, Colorado, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
     "id": "gh-andurilindustries-4263030007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1936,18 +1828,6 @@
       "Seattle, Washington, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5311846007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Anchorage, Alaska, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -2408,18 +2288,6 @@
       "Plantation, FL"
     ],
     "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
-    "sponsorship": "Other",
-    "posted": "2026-12-17",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-1922449e-efc0-42cd-83fd-e1adfaae6a14",
-    "company": "Gournay Consulting",
-    "title": "Systems Engineer 1",
-    "locations": [
-      "New Hope, PA"
-    ],
-    "url": "https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc",
     "sponsorship": "Other",
     "posted": "2026-12-17",
     "source": "SimplifyJobs"
@@ -3749,18 +3617,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-4b07c92d-573c-4050-93ff-af4e2063ce2e",
-    "company": "JSL Technologies",
-    "title": "Entry Level Software Engineer",
-    "locations": [
-      "Port Hueneme, CA"
-    ],
-    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662",
-    "sponsorship": "Other",
-    "posted": "2026-12-02",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-1df3c5da-1f52-4d83-946f-e165229c209e",
     "company": "Sparksoft",
     "title": "Junior Software Engineer",
@@ -4037,6 +3893,18 @@
     "url": "https://boards.greenhouse.io/spacex/jobs/8957873002",
     "sponsorship": "Other",
     "posted": "2026-11-21",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-2826d282-8f4d-4136-ac55-8b63c5942327",
+    "company": "Rise Internet",
+    "title": "Software Engineer 1",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1",
+    "sponsorship": "Other",
+    "posted": "2026-11-20",
     "source": "SimplifyJobs"
   },
   {
@@ -5526,18 +5394,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-496e4a89-aec2-4140-9d31-bbe243daa7cb",
-    "company": "SambaNova Systems",
-    "title": "Design Verification Engineer New Grad",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
-    "sponsorship": "Other",
-    "posted": "2026-10-27",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-ed4c478b-2e20-454c-86be-b6f89d9a1731",
     "company": "CleanSlate Technology Group",
     "title": "Associate Data Engineer",
@@ -5799,30 +5655,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-b3d81928-6c26-432f-8a0a-36602c2eefcb",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
-    "sponsorship": "",
-    "posted": "2026-10-22",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-66b495eb-aaf9-4bf9-a759-41854534add7",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
-    "sponsorship": "",
-    "posted": "2026-10-22",
-    "source": "Lever"
-  },
-  {
     "id": "ashby-ramp-09360e92-fc95-4ba6-9611-dfefd60b13ce",
     "company": "Ramp",
     "title": "Software Engineer, Forward Deployed, Enterprise Product",
@@ -6002,18 +5834,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-90329118-d9b7-4b96-acdf-13377e3196ac",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Query Engines",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
-    "sponsorship": "",
-    "posted": "2026-10-19",
-    "source": "Lever"
-  },
-  {
     "id": "simplify-22a0a05d-ff1a-4abe-a1be-ef55d7b01fa9",
     "company": "VTG",
     "title": "Junior Software Engineer",
@@ -6171,18 +5991,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-29630180-0f10-4826-801f-12e226d3c7f1",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "Laurel, MD"
-    ],
-    "url": "https://jobs.lever.co/palantir/29630180-0f10-4826-801f-12e226d3c7f1",
-    "sponsorship": "",
-    "posted": "2026-10-13",
-    "source": "Lever"
-  },
-  {
     "id": "simplify-ba43adfb-cd21-4662-9f8e-7ace578f3cfd",
     "company": "Duolingo",
     "title": "AI Research Engineer New Grad",
@@ -6219,18 +6027,6 @@
     "sponsorship": "Other",
     "posted": "2026-10-12",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "lever-palantir-5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "Norfolk, VA"
-    ],
-    "url": "https://jobs.lever.co/palantir/5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
-    "sponsorship": "",
-    "posted": "2026-10-12",
-    "source": "Lever"
   },
   {
     "id": "simplify-8944e3f6-18d2-4e20-b86a-23223ceba88f",
@@ -6788,18 +6584,6 @@
     "sponsorship": "Other",
     "posted": "2026-09-24",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "lever-palantir-a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "Kitsap, WA"
-    ],
-    "url": "https://jobs.lever.co/palantir/a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
-    "sponsorship": "",
-    "posted": "2026-09-24",
-    "source": "Lever"
   },
   {
     "id": "simplify-367e2e43-5881-4312-9e29-9606b3347b8f",
@@ -9285,18 +9069,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
-    "sponsorship": "",
-    "posted": "2026-06-29",
-    "source": "Lever"
-  },
-  {
     "id": "simplify-9c338480-379d-4ca7-b5c9-3cb606516e95",
     "company": "Cylake",
     "title": "Software Engineer \u2013 University Grad",
@@ -9319,30 +9091,6 @@
     "sponsorship": "Other",
     "posted": "2026-06-26",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "lever-palantir-95e0d2b0-437a-4096-a5c6-0f247f426c90",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
-    "sponsorship": "",
-    "posted": "2026-06-25",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
-    "company": "Palantir",
-    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
-    "sponsorship": "",
-    "posted": "2026-06-24",
-    "source": "Lever"
   },
   {
     "id": "simplify-c524550c-525b-4838-8898-17e6386a560e",
@@ -9439,18 +9187,6 @@
     "sponsorship": "Other",
     "posted": "2026-06-16",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "lever-palantir-7ea66860-ae93-4139-9388-b7284cb33f37",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://jobs.lever.co/palantir/7ea66860-ae93-4139-9388-b7284cb33f37",
-    "sponsorship": "",
-    "posted": "2026-06-16",
-    "source": "Lever"
   },
   {
     "id": "simplify-441c3d0c-ee76-4f06-85bc-5c015f9c7452",
@@ -9594,114 +9330,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "lever-palantir-be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government - Federal Health and Civilian",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
-    "sponsorship": "",
-    "posted": "2026-05-07",
-    "source": "Lever"
-  },
-  {
-    "id": "simplify-65849b96-f8c1-491c-a19f-a23719bc19ce",
-    "company": "BAE Systems",
-    "title": "Entry Level Software Engineer",
-    "locations": [
-      "Totowa, NJ"
-    ],
-    "url": "https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer",
-    "sponsorship": "U.S. Citizenship is Required",
-    "posted": "2026-05-04",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "lever-palantir-0fccbe95-2520-4df3-8600-7897656c06a2",
-    "company": "Palantir",
-    "title": "Forward Deployed Infrastructure Engineer - US Government",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "url": "https://jobs.lever.co/palantir/0fccbe95-2520-4df3-8600-7897656c06a2",
-    "sponsorship": "",
-    "posted": "2026-05-04",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-e6789b17-62fb-4226-a079-f8c17ff19e2d",
-    "company": "Palantir",
-    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
-    "sponsorship": "",
-    "posted": "2026-03-20",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-5c7bb70c-83ea-43e7-8055-0c8f319f4333",
-    "company": "Palantir",
-    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
-    "sponsorship": "",
-    "posted": "2026-03-20",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-ac0dc094-2480-43c2-8495-26ade227ff4f",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, Internship - France",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
-    "sponsorship": "",
-    "posted": "2026-03-10",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-689e6869-01bc-40f1-b580-adb33a020065",
-    "company": "Palantir",
-    "title": "Forward Deployed Reliability Engineer",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/689e6869-01bc-40f1-b580-adb33a020065",
-    "sponsorship": "",
-    "posted": "2026-02-10",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-d83fac1c-353e-4b77-a586-3276b1090b6e",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "Fayetteville, NC"
-    ],
-    "url": "https://jobs.lever.co/palantir/d83fac1c-353e-4b77-a586-3276b1090b6e",
-    "sponsorship": "",
-    "posted": "2026-01-12",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-315f695d-04d1-4a9a-848e-cb2bec7a997e",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, Internship - US Government",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
-    "sponsorship": "",
-    "posted": "2025-12-11",
-    "source": "Lever"
-  },
-  {
     "id": "ashby-openai-533c0fc9-b773-476d-9f96-a0528efbab0e",
     "company": "Openai",
     "title": "Forward Deployed Software Engineer - NYC",
@@ -9726,18 +9354,6 @@
     "source": "Ashby"
   },
   {
-    "id": "lever-palantir-7d75bed5-45d8-4876-840a-2d92ea79c98d",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Infrastructure",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "url": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d",
-    "sponsorship": "",
-    "posted": "2025-08-19",
-    "source": "Lever"
-  },
-  {
     "id": "ashby-notion-10437426-14c8-4c45-8075-67959ce80393",
     "company": "Notion",
     "title": "Forward Deployed Engineer, GTM, AMER",
@@ -9748,221 +9364,5 @@
     "sponsorship": "",
     "posted": "2025-08-07",
     "source": "Ashby"
-  },
-  {
-    "id": "lever-palantir-84131e3f-455e-47fc-9c11-898d95f09048",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "url": "https://jobs.lever.co/palantir/84131e3f-455e-47fc-9c11-898d95f09048",
-    "sponsorship": "",
-    "posted": "2025-07-29",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-4abf26b4-795c-420a-bf22-1ab98db268b4",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Infrastructure",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
-    "sponsorship": "",
-    "posted": "2025-06-26",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-4d5a144e-87ea-45e2-a68c-3fad590629af",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Production Infrastructure",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
-    "sponsorship": "",
-    "posted": "2025-06-26",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-e1a6c138-98bf-45e2-97f7-2c70371cc38a",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Production Infrastructure",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
-    "sponsorship": "",
-    "posted": "2025-06-26",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-0a838e66-1ab0-4fc4-b4d3-4671c0352278",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Defense",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
-    "sponsorship": "",
-    "posted": "2025-06-19",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-f362d7aa-360d-4059-ab38-f482742693b3",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad - Defense",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3",
-    "sponsorship": "",
-    "posted": "2025-06-19",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
-    "sponsorship": "",
-    "posted": "2025-06-13",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-13f99633-43b5-4459-8e84-25073f257c18",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - Warp Speed",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/13f99633-43b5-4459-8e84-25073f257c18",
-    "sponsorship": "",
-    "posted": "2025-02-07",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-4cba9c95-d16f-440d-83e7-2352480f689f",
-    "company": "Palantir",
-    "title": "Forward Deployed Enablement Engineer - Customer Success",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f",
-    "sponsorship": "",
-    "posted": "2024-11-13",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-636fc05c-d348-4a06-be51-597cb9e07488",
-    "company": "Palantir",
-    "title": "Forward Deployed AI Engineer",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/636fc05c-d348-4a06-be51-597cb9e07488",
-    "sponsorship": "",
-    "posted": "2024-03-22",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-b57f08e9-546c-4b9b-8d21-db0ebbc11363",
-    "company": "Palantir",
-    "title": "Forward Deployed Infrastructure Engineer - US Government",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/b57f08e9-546c-4b9b-8d21-db0ebbc11363",
-    "sponsorship": "",
-    "posted": "2023-09-14",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-e0010393-c300-446f-bf67-fa2ef067f16f",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, Internship - US Government",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
-    "sponsorship": "",
-    "posted": "2022-06-30",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer, New Grad - US Government",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
-    "sponsorship": "",
-    "posted": "2022-06-30",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-ce8ca664-60dc-4f9a-8986-3c96673bcfdf",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "url": "https://jobs.lever.co/palantir/ce8ca664-60dc-4f9a-8986-3c96673bcfdf",
-    "sponsorship": "",
-    "posted": "2022-04-07",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-94984771-0704-446c-88c6-91ce748f6d92",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92",
-    "sponsorship": "",
-    "posted": "2021-07-01",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-c34b424e-caf2-455a-b104-ae1096ccca29",
-    "company": "Palantir",
-    "title": "Software Engineer, New Grad",
-    "locations": [
-      "Denver, CO"
-    ],
-    "url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29",
-    "sponsorship": "",
-    "posted": "2020-10-27",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer - US Government",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
-    "sponsorship": "",
-    "posted": "2020-06-02",
-    "source": "Lever"
-  },
-  {
-    "id": "lever-palantir-dab396d4-2f14-4796-aac0-0d82883dccf0",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer",
-    "locations": [
-      "New York, NY"
-    ],
-    "url": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0",
-    "sponsorship": "",
-    "posted": "2014-01-23",
-    "source": "Lever"
   }
 ]
