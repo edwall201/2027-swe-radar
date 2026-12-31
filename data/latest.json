@@ -12,25 +12,88 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4485699140",
-    "company": "Amazon",
-    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "id": "simplify-90cc9561-ef65-4a4c-84a5-43a7c77327c5",
+    "company": "Red Hawk Technologies",
+    "title": "Entry Level AI Engineer",
     "locations": [
-      "Seattle, WA"
+      "Cincinnati, OH"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4485699140",
+    "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+    "sponsorship": "Other",
+    "posted": "2026-12-31",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-0f4e0eaf-020c-465c-b7e3-118e39a53384",
+    "company": "Northwestern Mutual",
+    "title": "Data Engineer 1",
+    "locations": [
+      "Milwaukee, WI"
+    ],
+    "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1",
+    "sponsorship": "Other",
+    "posted": "2026-12-31",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-f9c2d3d6-08af-4f21-ae1f-ce61f74c2d6d",
+    "company": "Amazon",
+    "title": "Cloud Hardware Development Engineer \u2013 Early Career",
+    "locations": [
+      "Seattle, WA",
+      "Austin, TX",
+      "Cupertino, CA",
+      "Denver, CO"
+    ],
+    "url": "https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
+    "sponsorship": "Other",
+    "posted": "2026-12-31",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4465226718",
+    "company": "C3 AI",
+    "title": "Platform Full-Stack Engineer, New Grad 2027",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4465226718",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4481577190",
+    "id": "linkedin-4485694659",
     "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
     "locations": [
       "Boston, MA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4481577190",
+    "url": "https://www.linkedin.com/jobs/view/4485694659",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4485689739",
+    "company": "Amazon",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "locations": [
+      "East Palo Alto, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4485689739",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4505719821",
+    "company": "Agiliti",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4505719821",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
@@ -251,42 +314,6 @@
       "Omaha, NE"
     ],
     "url": "https://www.linkedin.com/jobs/view/4506545836",
-    "sponsorship": "",
-    "posted": "2026-12-30",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4507394436",
-    "company": "Loop",
-    "title": "2027 New Grad | AI Software Engineer (SF)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4507394436",
-    "sponsorship": "",
-    "posted": "2026-12-30",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4507399273",
-    "company": "Loop",
-    "title": "2027 New Grad | AI Software Engineer (Chicago)",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4507399273",
-    "sponsorship": "",
-    "posted": "2026-12-30",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4490103280",
-    "company": "Shield",
-    "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4490103280",
     "sponsorship": "",
     "posted": "2026-12-30",
     "source": "LinkedIn"
@@ -570,37 +597,13 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4475057365",
-    "company": "ByteDance",
-    "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+    "id": "linkedin-4506252718",
+    "company": "Together AI",
+    "title": "Software Engineer, New Grad (2027)",
     "locations": [
-      "Seattle, WA"
+      "San Francisco, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4475057365",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4498660598",
-    "company": "Morgan Stanley",
-    "title": "Associate, Software Engineer",
-    "locations": [
-      "Alpharetta, GA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4498660598",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4499242430",
-    "company": "Shield",
-    "title": "Engineer I, Software Integration - New Grad - 6214",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4499242430",
+    "url": "https://www.linkedin.com/jobs/view/4506252718",
     "sponsorship": "",
     "posted": "2026-12-29",
     "source": "LinkedIn"
@@ -653,18 +656,6 @@
     "sponsorship": "Other",
     "posted": "2026-12-28",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "linkedin-4434155092",
-    "company": "Palantir Technologies",
-    "title": "Software Engineer, New Grad - Production Infrastructure",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4434155092",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-db113000-3723-471f-b155-58369f70308f",
@@ -2516,18 +2507,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-39667119-9873-4056-9ab6-55558bf51c54",
-    "company": "Red Hawk Technologies",
-    "title": "AI Engineer Entry Level",
-    "locations": [
-      "Remote in USA"
-    ],
-    "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
-    "sponsorship": "Other",
-    "posted": "2026-12-16",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-f581cd60-2d68-40a0-b174-c6090e5ea7cb",
     "company": "CoorsTek",
     "title": "Data Engineer 1",
@@ -4178,6 +4157,18 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "simplify-de538fe7-720d-4c6d-81cf-4af9461b6179",
+    "company": "TSC",
+    "title": "Computer/Electrical Engineer 1",
+    "locations": [
+      "Bloomington, IN"
+    ],
+    "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1",
+    "sponsorship": "Other",
+    "posted": "2026-11-18",
+    "source": "SimplifyJobs"
+  },
+  {
     "id": "simplify-4f5ded9e-aef3-4c23-8c8f-9cca2070dba9",
     "company": "Millennial Software Solutions",
     "title": "Entry Level Full Stack Developer",
@@ -5296,18 +5287,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-f0518227-634a-49fb-8e4e-eba9d347a10e",
-    "company": "Morningstar",
-    "title": "Associate Software Engineer - Central Tech AI",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
-    "sponsorship": "Other",
-    "posted": "2026-10-29",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-5c4d2a11-3b2b-42e0-9642-76a48bd79428",
     "company": "TSC",
     "title": "Junior Software Engineer",
@@ -6417,18 +6396,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-eeb61a55-e885-45c8-a56f-8a173d4848d6",
-    "company": "Resmed",
-    "title": "Associate Android Developer",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/San-Diego-CA-United-States/Associate-Android-Developer_JR_053888-1",
-    "sponsorship": "Other",
-    "posted": "2026-10-05",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-5ca6ffaa-b127-49e1-b986-4aaa08139fb3",
     "company": "Hewlett Packard Enterprise",
     "title": "Graduate Systems/Software Engineer 1",
@@ -6634,22 +6601,6 @@
       "NYC"
     ],
     "url": "https://jobs.ashbyhq.com/trunk%20tools/414cdb32-9e5e-4679-8736-93cc28f7cf44/application?embed=true",
-    "sponsorship": "Other",
-    "posted": "2026-09-24",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-9ac8fdf1-ae90-4f20-8e32-7a3f2c0d52e9",
-    "company": "Adobe",
-    "title": "Software Engineer New Grad",
-    "locations": [
-      "Seattle, WA",
-      "Austin, TX",
-      "San Jose, CA",
-      "NYC",
-      "Lehi, UT"
-    ],
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
     "sponsorship": "Other",
     "posted": "2026-09-24",
     "source": "SimplifyJobs"
