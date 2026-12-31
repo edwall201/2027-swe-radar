@@ -1,24 +1,36 @@
 [
   {
-    "id": "linkedin-4507546360",
-    "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "id": "simplify-32f05ded-d8ba-4aac-84cc-2e07cd1dd655",
+    "company": "Tutor Intelligence",
+    "title": "Electrical Engineer \u2013 Early Career - Robotics",
     "locations": [
-      "Minneapolis, MN"
+      "Watertown, MA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4507546360",
+    "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611/application?embed=true",
+    "sponsorship": "Other",
+    "posted": "2026-12-31",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4485699140",
+    "company": "Amazon",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4485699140",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4507536706",
-    "company": "Amazon Web Services (AWS)",
-    "title": "Software Development Engineer I",
+    "id": "linkedin-4481577190",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Early Career - 2027 (US)",
     "locations": [
-      "Seattle, WA"
+      "Boston, MA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4507536706",
+    "url": "https://www.linkedin.com/jobs/view/4481577190",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
@@ -196,6 +208,18 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "simplify-c76c6487-b449-4470-956c-d5dd09b1c8bb",
+    "company": "Agiliti",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "url": "https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1",
+    "sponsorship": "Other",
+    "posted": "2026-12-30",
+    "source": "SimplifyJobs"
+  },
+  {
     "id": "gh-databricks-8975456002",
     "company": "Databricks",
     "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
@@ -218,6 +242,54 @@
     "sponsorship": "",
     "posted": "2026-12-30",
     "source": "Greenhouse"
+  },
+  {
+    "id": "linkedin-4506545836",
+    "company": "Emonics LLC",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Omaha, NE"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4506545836",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507394436",
+    "company": "Loop",
+    "title": "2027 New Grad | AI Software Engineer (SF)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507394436",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507399273",
+    "company": "Loop",
+    "title": "2027 New Grad | AI Software Engineer (Chicago)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507399273",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4490103280",
+    "company": "Shield",
+    "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4490103280",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
   },
   {
     "id": "simplify-4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
@@ -498,6 +570,42 @@
     "source": "LinkedIn"
   },
   {
+    "id": "linkedin-4475057365",
+    "company": "ByteDance",
+    "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4475057365",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4498660598",
+    "company": "Morgan Stanley",
+    "title": "Associate, Software Engineer",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4498660598",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4499242430",
+    "company": "Shield",
+    "title": "Engineer I, Software Integration - New Grad - 6214",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4499242430",
+    "sponsorship": "",
+    "posted": "2026-12-29",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-69f0c12c-4393-4851-9504-8919becb47e3",
     "company": "Leonardo DRS",
     "title": "Product Engineer New Grad",
@@ -547,25 +655,13 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4504765359",
-    "company": "Lockheed Martin",
-    "title": "Software Engineer Associate- Early Career",
+    "id": "linkedin-4434155092",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, New Grad - Production Infrastructure",
     "locations": [
-      "Owego, NY"
+      "Seattle, WA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4504765359",
-    "sponsorship": "",
-    "posted": "2026-12-28",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4504765478",
-    "company": "Lockheed Martin",
-    "title": "Software Engineer - Early Career",
-    "locations": [
-      "Littleton, CO"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4504765478",
+    "url": "https://www.linkedin.com/jobs/view/4434155092",
     "sponsorship": "",
     "posted": "2026-12-28",
     "source": "LinkedIn"
@@ -898,18 +994,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-df00a400-0c90-467b-8007-5191931414d6",
-    "company": "IBM",
-    "title": "Associate Application Developer IBM Tech & Red Hat",
-    "locations": [
-      "Baton Rouge, LA"
-    ],
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806",
-    "sponsorship": "Other",
-    "posted": "2026-12-25",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-d3342a94-dae3-44ee-9b1d-9a9f00676599",
     "company": "IBM",
     "title": "Entry Level Software Engineer",
@@ -1074,18 +1158,6 @@
       "King of Prussia, PA"
     ],
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478132136",
-    "sponsorship": "Other",
-    "posted": "2026-12-25",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-f69bc68d-4cf6-4171-a007-56620c6537da",
-    "company": "Lockheed Martin",
-    "title": "Component Engineer Associate Early Career - Space",
-    "locations": [
-      "Littleton, CO"
-    ],
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477853198",
     "sponsorship": "Other",
     "posted": "2026-12-25",
     "source": "SimplifyJobs"
@@ -1825,6 +1897,18 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-4263030007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Seattle, Washington, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-5311846007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1844,18 +1928,6 @@
       "Colorado Springs, Colorado, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-4263030007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Seattle, Washington, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -2139,18 +2211,6 @@
       "NYC"
     ],
     "url": "http://www.actively.ai/careers?gh_jid=5516477008",
-    "sponsorship": "Other",
-    "posted": "2026-12-20",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-b5071006-c132-42a1-b260-1765efa13ecd",
-    "company": "Tutor Intelligence",
-    "title": "Electrical Engineer \u2013 Early Career - Robotics",
-    "locations": [
-      "Watertown, MA"
-    ],
-    "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true",
     "sponsorship": "Other",
     "posted": "2026-12-20",
     "source": "SimplifyJobs"
@@ -4125,6 +4185,18 @@
       "Chantilly, VA"
     ],
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528",
+    "sponsorship": "Other",
+    "posted": "2026-11-18",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-e165d995-0e7e-4b45-bc5d-c046f6db1f4c",
+    "company": "Karman Space & Defense",
+    "title": "Electrical Engineer 1",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://job-boards.greenhouse.io/karmanspacedefense/jobs/4513581009",
     "sponsorship": "Other",
     "posted": "2026-11-18",
     "source": "SimplifyJobs"
@@ -6333,18 +6405,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-30f08773-3f97-4bba-bcfc-19963e4b0a78",
-    "company": "RTX",
-    "title": "Electrical Engineer 1 - Hardware Engineering",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465",
-    "sponsorship": "Other",
-    "posted": "2026-10-05",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-96e1951b-5f22-4c47-8da1-269eee7486fa",
     "company": "ID.me",
     "title": "Software Development Engineer 2 New Grad - Life Hub - Super App",
@@ -6550,23 +6610,6 @@
       "Seattle, WA"
     ],
     "url": "https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job",
-    "sponsorship": "Other",
-    "posted": "2026-09-24",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-3248cc32-d514-472b-9277-9ee00783420d",
-    "company": "Adobe",
-    "title": "Machine Learning Engineer New Grad",
-    "locations": [
-      "Seattle, WA",
-      "Austin, TX",
-      "San Jose, CA",
-      "Waltham, MA",
-      "NYC",
-      "Lehi, UT"
-    ],
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
     "sponsorship": "Other",
     "posted": "2026-09-24",
     "source": "SimplifyJobs"
@@ -6955,30 +6998,6 @@
       "Austin, TX"
     ],
     "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1",
-    "sponsorship": "Other",
-    "posted": "2026-09-14",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-20c219ed-2b13-43ed-85e8-bac0e02f0616",
-    "company": "Stanley Black & Decker",
-    "title": "Electrical Engineer 1",
-    "locations": [
-      "Towson, MD"
-    ],
-    "url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineer-1--Electrical_REQ-1000052382",
-    "sponsorship": "Other",
-    "posted": "2026-09-14",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-0d66e489-1c30-4530-b119-1cffa6f507f7",
-    "company": "Stanley Black & Decker",
-    "title": "Software Engineer 1 - Motor Control",
-    "locations": [
-      "Towson, MD"
-    ],
-    "url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineer-1--Software-Engineering---Motor-Control_REQ-1000052383",
     "sponsorship": "Other",
     "posted": "2026-09-14",
     "source": "SimplifyJobs"
@@ -7414,6 +7433,18 @@
       "Huntsville, AL"
     ],
     "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326",
+    "sponsorship": "Other",
+    "posted": "2026-08-31",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-775cf795-bab4-41d3-b037-a631ffe4c267",
+    "company": "NXP Semiconductors",
+    "title": "Entry Level NVM Reliability Lab Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302",
     "sponsorship": "Other",
     "posted": "2026-08-31",
     "source": "SimplifyJobs"
@@ -9390,18 +9421,6 @@
     "sponsorship": "",
     "posted": "2026-05-21",
     "source": "Ashby"
-  },
-  {
-    "id": "simplify-76d1071c-8da4-43c1-8ea3-64c0ce8311fd",
-    "company": "NVIDIA",
-    "title": "Systems Software Engineer New Grad",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083",
-    "sponsorship": "Other",
-    "posted": "2026-05-12",
-    "source": "SimplifyJobs"
   },
   {
     "id": "simplify-948069a6-1ba7-4d4e-a5ad-e2910de7f5f1",
