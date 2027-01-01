@@ -48,18 +48,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "linkedin-4498391016",
-    "company": "Archer",
-    "title": "Associate Application Engineer (2027 Graduates)",
-    "locations": [
-      "McLean, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4498391016",
-    "sponsorship": "",
-    "posted": "2027-01-01",
-    "source": "LinkedIn"
-  },
-  {
     "id": "simplify-32f05ded-d8ba-4aac-84cc-2e07cd1dd655",
     "company": "Tutor Intelligence",
     "title": "Electrical Engineer \u2013 Early Career - Robotics",
@@ -305,18 +293,6 @@
     "sponsorship": "Other",
     "posted": "2026-12-30",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "linkedin-4499023788",
-    "company": "Peraton",
-    "title": "Software Engineering, Associate - Herndon, VA",
-    "locations": [
-      "Herndon, VA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4499023788",
-    "sponsorship": "",
-    "posted": "2026-12-30",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
@@ -583,18 +559,6 @@
     "sponsorship": "Other",
     "posted": "2026-12-29",
     "source": "SimplifyJobs"
-  },
-  {
-    "id": "linkedin-4498660598",
-    "company": "Morgan Stanley",
-    "title": "Associate, Software Engineer",
-    "locations": [
-      "Alpharetta, GA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4498660598",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
   },
   {
     "id": "simplify-69f0c12c-4393-4851-9504-8919becb47e3",
@@ -1828,6 +1792,18 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-5155536007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Honolulu, Hawaii, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-4263030007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1835,18 +1811,6 @@
       "Seattle, Washington, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5311846007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Anchorage, Alaska, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -1876,13 +1840,13 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5155536007",
+    "id": "gh-andurilindustries-5311846007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
     "locations": [
-      "Honolulu, Hawaii, United States"
+      "Anchorage, Alaska, United States"
     ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -3152,6 +3116,18 @@
       "Germantown, WI"
     ],
     "url": "https://chamberlain.wd1.myworkdayjobs.com/Systems_LLC/job/Germantown-WI/Electrical-Engineer-1_JR31825-1",
+    "sponsorship": "Other",
+    "posted": "2026-12-09",
+    "source": "SimplifyJobs"
+  },
+  {
+    "id": "simplify-ab87db28-2275-4033-af52-696ae6c6fbca",
+    "company": "NXP Semiconductors",
+    "title": "Entry Level Product/Test Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659",
     "sponsorship": "Other",
     "posted": "2026-12-09",
     "source": "SimplifyJobs"
