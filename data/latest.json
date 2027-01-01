@@ -1,5 +1,17 @@
 [
   {
+    "id": "simplify-3db7fec6-aa39-4fcf-89f6-f9784349a457",
+    "company": "Medical Mutual of Ohio",
+    "title": "Software Developer 1",
+    "locations": [
+      "Brooklyn, OH"
+    ],
+    "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+    "sponsorship": "Other",
+    "posted": "2027-01-01",
+    "source": "SimplifyJobs"
+  },
+  {
     "id": "simplify-32f05ded-d8ba-4aac-84cc-2e07cd1dd655",
     "company": "Tutor Intelligence",
     "title": "Electrical Engineer \u2013 Early Career - Robotics",
@@ -51,28 +63,52 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4465226718",
-    "company": "C3 AI",
-    "title": "Platform Full-Stack Engineer, New Grad 2027",
+    "id": "simplify-d01c76b4-234e-46df-b428-6158d345c91d",
+    "company": "HMSA",
+    "title": "Associate AI Engineer",
     "locations": [
-      "Redwood City, CA"
+      "Honolulu, HI"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4465226718",
-    "sponsorship": "",
+    "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+    "sponsorship": "Other",
     "posted": "2026-12-31",
-    "source": "LinkedIn"
+    "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4485694659",
-    "company": "Amazon",
-    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "id": "gh-databricks-8410762002",
+    "company": "Databricks",
+    "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
     "locations": [
-      "Boston, MA"
+      "United States"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4485694659",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
     "sponsorship": "",
     "posted": "2026-12-31",
-    "source": "LinkedIn"
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-databricks-8975456002",
+    "company": "Databricks",
+    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+    "locations": [
+      "New York City, New York; San Francisco, California"
+    ],
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-databricks-8611108002",
+    "company": "Databricks",
+    "title": "Forward Deployed Engineer (FDE) - Public Sector",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "Greenhouse"
   },
   {
     "id": "linkedin-4485689739",
@@ -87,13 +123,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4505719821",
-    "company": "Agiliti",
-    "title": "Associate Software Engineer",
+    "id": "linkedin-4485677971",
+    "company": "Amazon",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
     "locations": [
-      "Eden Prairie, MN"
+      "Austin, TX"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4505719821",
+    "url": "https://www.linkedin.com/jobs/view/4485677971",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504951411",
+    "company": "Spring EQ",
+    "title": "Software Engineer I",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504951411",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4504943715",
+    "company": "Spring EQ",
+    "title": "Software Engineer I",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4504943715",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
@@ -283,28 +343,16 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "gh-databricks-8975456002",
-    "company": "Databricks",
-    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+    "id": "linkedin-4499023788",
+    "company": "Peraton",
+    "title": "Software Engineering, Associate - Herndon, VA",
     "locations": [
-      "New York City, New York; San Francisco, California"
+      "Herndon, VA"
     ],
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "url": "https://www.linkedin.com/jobs/view/4499023788",
     "sponsorship": "",
     "posted": "2026-12-30",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-databricks-8611108002",
-    "company": "Databricks",
-    "title": "Forward Deployed Engineer (FDE) - Public Sector",
-    "locations": [
-      "United States"
-    ],
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002",
-    "sponsorship": "",
-    "posted": "2026-12-30",
-    "source": "Greenhouse"
+    "source": "LinkedIn"
   },
   {
     "id": "linkedin-4506545836",
@@ -314,6 +362,30 @@
       "Omaha, NE"
     ],
     "url": "https://www.linkedin.com/jobs/view/4506545836",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4491499062",
+    "company": "Relativity Space",
+    "title": "Software Engineer I (Factory Platform)",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4491499062",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507354159",
+    "company": "Skypark Solutions",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507354159",
     "sponsorship": "",
     "posted": "2026-12-30",
     "source": "LinkedIn"
@@ -585,25 +657,13 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "linkedin-4355383969",
-    "company": "Perpay Inc.",
-    "title": "Software Engineer, New Grad",
+    "id": "linkedin-4498660598",
+    "company": "Morgan Stanley",
+    "title": "Associate, Software Engineer",
     "locations": [
-      "Philadelphia, PA"
+      "Alpharetta, GA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4355383969",
-    "sponsorship": "",
-    "posted": "2026-12-29",
-    "source": "LinkedIn"
-  },
-  {
-    "id": "linkedin-4506252718",
-    "company": "Together AI",
-    "title": "Software Engineer, New Grad (2027)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4506252718",
+    "url": "https://www.linkedin.com/jobs/view/4498660598",
     "sponsorship": "",
     "posted": "2026-12-29",
     "source": "LinkedIn"
@@ -1648,18 +1708,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "gh-databricks-8410762002",
-    "company": "Databricks",
-    "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
-    "locations": [
-      "United States"
-    ],
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
     "id": "gh-andurilindustries-5136925007",
     "company": "Anduril",
     "title": "2027 Early Career Electrical Engineer",
@@ -1888,18 +1936,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-4263030007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Seattle, Washington, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
     "id": "gh-andurilindustries-5311846007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1919,6 +1955,18 @@
       "Colorado Springs, Colorado, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-4263030007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Seattle, Washington, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
@@ -5186,18 +5234,6 @@
       "San Diego, CA"
     ],
     "url": "https://qualcomm.eightfold.ai/careers/job/446721831785",
-    "sponsorship": "Other",
-    "posted": "2026-11-02",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-41e4e680-e101-406a-ad9b-be764e2504b5",
-    "company": "Proper Voltage",
-    "title": "Associate Electrical Engineer",
-    "locations": [
-      "Carlsbad, CA"
-    ],
-    "url": "https://ats.rippling.com/proper-voltage/jobs/7d272a91-31f4-4532-ba1d-9bbdc54672b4",
     "sponsorship": "Other",
     "posted": "2026-11-02",
     "source": "SimplifyJobs"
