@@ -1,5 +1,41 @@
 [
   {
+    "id": "linkedin-4501558262",
+    "company": "Intuit",
+    "title": "Software Engineer 1",
+    "locations": [
+      "Oakland, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4501558262",
+    "sponsorship": "",
+    "posted": "2027-01-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507951418",
+    "company": "Fonzi AI",
+    "title": "Founding Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507951418",
+    "sponsorship": "",
+    "posted": "2027-01-02",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507963041",
+    "company": "Fonzi AI",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507963041",
+    "sponsorship": "",
+    "posted": "2027-01-02",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-3db7fec6-aa39-4fcf-89f6-f9784349a457",
     "company": "Medical Mutual of Ohio",
     "title": "Software Developer 1",
@@ -60,18 +96,6 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4467954206",
-    "company": "Komatsu",
-    "title": "Software Engineer I",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "url": "https://www.linkedin.com/jobs/view/4467954206",
-    "sponsorship": "",
-    "posted": "2027-01-01",
-    "source": "LinkedIn"
-  },
-  {
     "id": "linkedin-4498752702",
     "company": "NetJets",
     "title": "New Grad Software Engineer Interview Day",
@@ -79,6 +103,42 @@
       "Columbus, OH"
     ],
     "url": "https://www.linkedin.com/jobs/view/4498752702",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4476105526",
+    "company": "Deloitte",
+    "title": "Banking Product Forward Deployed Engineer - Products & Platforms",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4476105526",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4491652398",
+    "company": "Savvy",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4491652398",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4499782573",
+    "company": "ConductorAI",
+    "title": "Forward Deployed Software Engineer",
+    "locations": [
+      "Honolulu, HI"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4499782573",
     "sponsorship": "",
     "posted": "2027-01-01",
     "source": "LinkedIn"
@@ -147,6 +207,18 @@
     "source": "SimplifyJobs"
   },
   {
+    "id": "linkedin-4465226718",
+    "company": "C3 AI",
+    "title": "Platform Full-Stack Engineer, New Grad 2027",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4465226718",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
     "id": "linkedin-4485694659",
     "company": "Amazon",
     "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
@@ -159,25 +231,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4481577190",
+    "id": "linkedin-4485689739",
     "company": "Amazon",
-    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
     "locations": [
-      "Boston, MA"
+      "East Palo Alto, CA"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4481577190",
+    "url": "https://www.linkedin.com/jobs/view/4485689739",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4507536706",
-    "company": "Amazon Web Services (AWS)",
-    "title": "Software Development Engineer I",
+    "id": "linkedin-4505719821",
+    "company": "Agiliti",
+    "title": "Associate Software Engineer",
     "locations": [
-      "Seattle, WA"
+      "Eden Prairie, MN"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4507536706",
+    "url": "https://www.linkedin.com/jobs/view/4505719821",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507829572",
+    "company": "Raydar",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507829572",
     "sponsorship": "",
     "posted": "2026-12-31",
     "source": "LinkedIn"
@@ -379,13 +463,37 @@
     "source": "LinkedIn"
   },
   {
-    "id": "linkedin-4491499062",
-    "company": "Relativity Space",
-    "title": "Software Engineer I (Factory Platform)",
+    "id": "linkedin-4507531443",
+    "company": "Zetta\u00b2",
+    "title": "Forward Deployed Engineer",
     "locations": [
-      "Long Beach, CA"
+      "Houston, TX"
     ],
-    "url": "https://www.linkedin.com/jobs/view/4491499062",
+    "url": "https://www.linkedin.com/jobs/view/4507531443",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4488679590",
+    "company": "Circadia Health",
+    "title": "Forward Deployed AI Engineer",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4488679590",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4454131968",
+    "company": "Analog Devices",
+    "title": "Forward Deployed Engineer",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4454131968",
     "sponsorship": "",
     "posted": "2026-12-30",
     "source": "LinkedIn"
@@ -1340,18 +1448,6 @@
     "source": "SimplifyJobs"
   },
   {
-    "id": "simplify-c82558d0-b26d-4ac0-a3d5-35964092c6f8",
-    "company": "Lockheed Martin",
-    "title": "Component Engineer Associate",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477701621",
-    "sponsorship": "Other",
-    "posted": "2026-12-25",
-    "source": "SimplifyJobs"
-  },
-  {
     "id": "simplify-93c2418e-0e06-49af-b78e-da0a5a99b7ed",
     "company": "Lockheed Martin",
     "title": "System Integration and Test Associate Engineer",
@@ -1385,18 +1481,6 @@
     "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
     "sponsorship": "Other",
     "posted": "2026-12-25",
-    "source": "SimplifyJobs"
-  },
-  {
-    "id": "simplify-d3316079-b533-4939-9fde-e6eeb4302d9a",
-    "company": "CHS",
-    "title": "Data Engineer - Associate",
-    "locations": [
-      "Inver Grove Heights, MN"
-    ],
-    "url": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors",
-    "sponsorship": "Other",
-    "posted": "2026-12-24",
     "source": "SimplifyJobs"
   },
   {
@@ -1888,42 +1972,6 @@
     "source": "Greenhouse"
   },
   {
-    "id": "gh-andurilindustries-5283460007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Colorado Springs, Colorado, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5311846007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Anchorage, Alaska, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5304081007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Washington, District of Columbia, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
     "id": "gh-andurilindustries-5155536007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1943,6 +1991,42 @@
       "Seattle, Washington, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5304081007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Washington, District of Columbia, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5311846007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Anchorage, Alaska, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
