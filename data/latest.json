@@ -48,6 +48,42 @@
     "source": "Greenhouse"
   },
   {
+    "id": "linkedin-4475159420",
+    "company": "Cincinnati Children's",
+    "title": "Developer I - Psychiatry",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4475159420",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4467954206",
+    "company": "Komatsu",
+    "title": "Software Engineer I",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4467954206",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4498752702",
+    "company": "NetJets",
+    "title": "New Grad Software Engineer Interview Day",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4498752702",
+    "sponsorship": "",
+    "posted": "2027-01-01",
+    "source": "LinkedIn"
+  },
+  {
     "id": "simplify-32f05ded-d8ba-4aac-84cc-2e07cd1dd655",
     "company": "Tutor Intelligence",
     "title": "Electrical Engineer \u2013 Early Career - Robotics",
@@ -109,6 +145,42 @@
     "sponsorship": "Other",
     "posted": "2026-12-31",
     "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4485694659",
+    "company": "Amazon",
+    "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4485694659",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4481577190",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Early Career - 2027 (US)",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4481577190",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4507536706",
+    "company": "Amazon Web Services (AWS)",
+    "title": "Software Development Engineer I",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4507536706",
+    "sponsorship": "",
+    "posted": "2026-12-31",
+    "source": "LinkedIn"
   },
   {
     "id": "simplify-a7356883-dca6-4a9d-9897-e0de62085ef3",
@@ -293,6 +365,30 @@
     "sponsorship": "Other",
     "posted": "2026-12-30",
     "source": "SimplifyJobs"
+  },
+  {
+    "id": "linkedin-4506545836",
+    "company": "Emonics LLC",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Omaha, NE"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4506545836",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "linkedin-4491499062",
+    "company": "Relativity Space",
+    "title": "Software Engineer I (Factory Platform)",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "url": "https://www.linkedin.com/jobs/view/4491499062",
+    "sponsorship": "",
+    "posted": "2026-12-30",
+    "source": "LinkedIn"
   },
   {
     "id": "simplify-4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
@@ -1792,6 +1888,42 @@
     "source": "Greenhouse"
   },
   {
+    "id": "gh-andurilindustries-5283460007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Colorado Springs, Colorado, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5311846007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Anchorage, Alaska, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
+    "id": "gh-andurilindustries-5304081007",
+    "company": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "locations": [
+      "Washington, District of Columbia, United States"
+    ],
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
+    "sponsorship": "",
+    "posted": "2026-12-22",
+    "source": "Greenhouse"
+  },
+  {
     "id": "gh-andurilindustries-5155536007",
     "company": "Anduril",
     "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
@@ -1811,42 +1943,6 @@
       "Seattle, Washington, United States"
     ],
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5283460007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Colorado Springs, Colorado, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5304081007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Washington, District of Columbia, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007",
-    "sponsorship": "",
-    "posted": "2026-12-22",
-    "source": "Greenhouse"
-  },
-  {
-    "id": "gh-andurilindustries-5311846007",
-    "company": "Anduril",
-    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
-    "locations": [
-      "Anchorage, Alaska, United States"
-    ],
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
     "sponsorship": "",
     "posted": "2026-12-22",
     "source": "Greenhouse"
